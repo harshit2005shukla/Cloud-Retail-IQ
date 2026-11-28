@@ -1,0 +1,1501 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+cust_69f423a8d0f9,u_5390365ad617,24592,goiania,GO
+cust_bdf557b79e8b,u_427ad3922900,46048,sao paulo,SP
+cust_844af010b188,u_2fd5cc42936b,39256,brasilia,DF
+cust_8c6ce47d2cfd,u_87c684ababc7,23434,belo horizonte,MG
+cust_2f4ad2ee93ec,u_b0047952cea6,81482,goiania,GO
+cust_c7358ac443b0,u_0638f29a8f5a,87397,rio de janeiro,RJ
+cust_d31bf25b542a,u_5a40f674ccec,14165,salvador,BA
+cust_2cc8d995536a,u_5e049c7a6069,22280,sao paulo,SP
+cust_56e72a07422a,u_11593aa34439,40495,brasilia,DF
+cust_e9d7088c3468,u_196a508379c8,88907,campinas,SP
+cust_0d3cc6654e8f,u_c493fa1ba6ef,83563,sao paulo,SP
+cust_b8b30129d6d3,u_003deaeb4619,95181,brasilia,DF
+cust_24fb61abe1d4,u_532a8eb0cfdc,81426,florianopolis,SC
+cust_53ac3f163ef3,u_a0bf30daeb17,38893,salvador,BA
+cust_635ae23237b8,u_9d54be4b8ed8,87236,recife,PE
+cust_79becb1c8d00,u_384235ac8363,10851,curitiba,PR
+cust_f480421b7221,u_923909997e15,65392,belo horizonte,MG
+cust_502e7e50acb8,u_52fd9bcb54be,46421,porto alegre,RS
+cust_9760cd71c4af,u_219d931cb715,38221,belo horizonte,MG
+cust_c9a6177bd930,u_27ed08002934,23396,porto alegre,RS
+cust_f2dfc89803ec,u_434ac91def1e,59797,rio de janeiro,RJ
+cust_896d60709e9e,u_e877a4839112,57052,rio de janeiro,RJ
+cust_4e31428ffddf,u_1b21fcb051b2,89131,porto alegre,RS
+cust_f8809229f51e,u_1f6c57ca874c,15695,curitiba,PR
+cust_adaba3fd05cf,u_5466672104be,70217,florianopolis,SC
+cust_f2aca30cb083,u_7545c5302200,26361,campinas,SP
+cust_5664760a8b60,u_d4708971471d,20328,salvador,BA
+cust_60251e850141,u_a4540dcba7db,48427,campinas,SP
+cust_989d25a4164c,u_e1b74846497b,91070,goiania,GO
+cust_e9d0ceaf9ddf,u_a67c47c5ae8e,85674,porto alegre,RS
+cust_3b6777c7efb2,u_b180a6339ae6,19116,brasilia,DF
+cust_cfc62ffe1629,u_f11b4d1ee5b3,96673,sao paulo,SP
+cust_9d0e05b04766,u_0acf95ca03b8,47930,brasilia,DF
+cust_8c5d7d4dcc62,u_f57167888954,40512,rio de janeiro,RJ
+cust_0b1646000cfe,u_f551d902cb5b,59823,rio de janeiro,RJ
+cust_6f6e80e303e2,u_137652384fe9,69429,curitiba,PR
+cust_6e5d4cc7ff60,u_cd75049a7442,57819,goiania,GO
+cust_018ed6db9fa6,u_e6b92078b714,58520,belo horizonte,MG
+cust_39b5b4217401,u_49a2d77d9988,37460,porto alegre,RS
+cust_1531c04b4e41,u_248f8f206b58,44993,goiania,GO
+cust_540337fb6a39,u_561cc43e09e7,99593,florianopolis,SC
+cust_d12faffa91c6,u_adc436cbe153,19358,goiania,GO
+cust_8c1b5b597e78,u_eb26d2c033cf,93227,fortaleza,CE
+cust_3676de00f456,u_97b31d1c60b6,80010,belo horizonte,MG
+cust_6a027cfbf31e,u_ecd10ec19bd6,42087,florianopolis,SC
+cust_12019824e3c5,u_9001c6bf4340,70589,belo horizonte,MG
+cust_7655b74aaae9,u_566d925c3e41,45382,salvador,BA
+cust_913947bf03a7,u_3fb6da978c9a,83000,goiania,GO
+cust_e34bbab447c7,u_cc963b824180,99733,brasilia,DF
+cust_7843f9f2e216,u_8c1acce4a86d,17331,porto alegre,RS
+cust_d74ea58ada98,u_467c5d6fd60e,14207,brasilia,DF
+cust_210e5930f08e,u_1526c6e00bf8,62581,porto alegre,RS
+cust_199dce9941d4,u_b0339e3e232a,18675,curitiba,PR
+cust_36cc8dbdea6a,u_4688dd085d87,84341,brasilia,DF
+cust_1deea977b7ac,u_768ff90f7883,51245,florianopolis,SC
+cust_61915d7feae3,u_8bfa13f624ce,95909,brasilia,DF
+cust_1f22a426a5d9,u_a6363bade8b0,61856,recife,PE
+cust_f0d8a1b44f31,u_247f7d9d2d5f,70142,goiania,GO
+cust_ffdfd1a67dbf,u_c4d35cb7eb12,44718,belo horizonte,MG
+cust_7b14c9e1f81b,u_ca8d6af37882,42325,belo horizonte,MG
+cust_4ff01eb3c6d0,u_d5f7e2da249f,83579,florianopolis,SC
+cust_99db1986c895,u_2b00258b1613,44438,campinas,SP
+cust_2efe9250ca4d,u_e9be5bd3322e,86622,florianopolis,SC
+cust_eb4f0aaa29de,u_5140ebd63186,86484,salvador,BA
+cust_cae22b821e93,u_6f6ace93e758,57447,salvador,BA
+cust_62b3c0e1bc3f,u_1926d42b43bd,28131,brasilia,DF
+cust_b1db0a0f4369,u_e3766381aee5,74686,campinas,SP
+cust_1b44aee71305,u_22790504f019,16175,rio de janeiro,RJ
+cust_ba9ea962b8fe,u_09af322610a5,30033,rio de janeiro,RJ
+cust_a2153205a6d6,u_915ab41d339d,30969,goiania,GO
+cust_c9a75e6bc796,u_9b817e1a7823,65333,goiania,GO
+cust_b06cf0b2d57e,u_36bdc1186a68,18326,fortaleza,CE
+cust_2789c973041c,u_2c1f5640da74,60019,salvador,BA
+cust_fecd95d8abb9,u_eb63f84c15c8,71348,fortaleza,CE
+cust_93b7247be269,u_2f1ad0c88484,42953,campinas,SP
+cust_90ab0fe7e858,u_b73f7c6e1262,11504,campinas,SP
+cust_92a55455ff40,u_fedb3ac9c4f8,25014,goiania,GO
+cust_314ee3e9275f,u_3092bddd0fbf,80381,goiania,GO
+cust_81aa52cf8a1a,u_85b73cdcd7b5,94012,curitiba,PR
+cust_5749d8959f57,u_e9ac49a72030,24621,porto alegre,RS
+cust_e93dc26eb28f,u_c7d1763e7162,66985,curitiba,PR
+cust_663bd52cf517,u_31d7fbda847f,69470,belo horizonte,MG
+cust_654ba680156f,u_36a13b7380e7,44522,sao paulo,SP
+cust_84e27d0e6981,u_386ced683892,33416,campinas,SP
+cust_8cc4c93dbcda,u_a5a847ff0928,23947,campinas,SP
+cust_5278097c92fe,u_b1716baffca1,49117,goiania,GO
+cust_41eac7f26b9e,u_2eacba1ffa06,76540,goiania,GO
+cust_d9efa0941227,u_debf32265ce7,36071,fortaleza,CE
+cust_d9a2fdc807e1,u_d8e3aaab61dc,59009,belo horizonte,MG
+cust_29d5dc69d943,u_d57ac1067394,80697,belo horizonte,MG
+cust_6cb249ed703c,u_94803de85321,10074,campinas,SP
+cust_915a7298924a,u_7ec5b7514b2f,52487,fortaleza,CE
+cust_c09a6cb4e765,u_7d9cebf67eca,12552,recife,PE
+cust_50873c342603,u_dd08ade16ee5,57576,rio de janeiro,RJ
+cust_d9b2d5c8ec75,u_78c8c99b09ee,41385,curitiba,PR
+cust_b70ef7c5bb70,u_cbd7a6517729,41571,sao paulo,SP
+cust_55a14102cd62,u_b11d2111dfd8,20322,fortaleza,CE
+cust_0e7a06f8ca6d,u_85b988f4d827,73699,rio de janeiro,RJ
+cust_084c370b8f42,u_090619f007ed,79822,rio de janeiro,RJ
+cust_7573c06dc9c6,u_fcd1c4a482f1,26828,belo horizonte,MG
+cust_7c567fa2e29b,u_26e08987d6a4,72296,goiania,GO
+cust_c386190dac78,u_55e1995898d9,31643,campinas,SP
+cust_734de73fee5f,u_1a44feef29c9,79163,curitiba,PR
+cust_991bf9e0cd5f,u_c0619ac10a64,65461,fortaleza,CE
+cust_b67bf917f5a9,u_77ce30344b94,80686,brasilia,DF
+cust_11ccb711fcd6,u_3eb6dce1d018,36365,florianopolis,SC
+cust_3b22215d4162,u_8b7c16a56c54,50857,florianopolis,SC
+cust_d45366f74d50,u_67a00581bf21,98039,salvador,BA
+cust_89960e06e593,u_5d40979f33cd,58944,goiania,GO
+cust_3e4f822f85ec,u_f536bfe50c16,77839,recife,PE
+cust_bb05204d517c,u_dc836fe85cc7,25860,recife,PE
+cust_6b4042c33679,u_b71d9dc3826e,39451,brasilia,DF
+cust_98294a3a9f2f,u_2d10cd4f29d2,54313,rio de janeiro,RJ
+cust_707a49b01d19,u_46ae609fc0d5,87110,sao paulo,SP
+cust_b3b58b0c48eb,u_abdad0f1b047,40161,campinas,SP
+cust_8d7c2b940c78,u_e024aec77b81,38864,fortaleza,CE
+cust_b46c9507747e,u_27af23dccde4,19305,sao paulo,SP
+cust_a7dcb12b9082,u_0e8e4ab5c162,92719,florianopolis,SC
+cust_3dc6200c935b,u_3ac98697be13,40007,sao paulo,SP
+cust_9b32115ece54,u_ddb49b7fdc59,14117,rio de janeiro,RJ
+cust_7ddac9287950,u_8dae5bfc579d,19287,porto alegre,RS
+cust_a825b88bd310,u_edf4bd6f686a,41195,campinas,SP
+cust_3ed252ffa0a6,u_0f68eebd0933,97684,curitiba,PR
+cust_a27631c8330b,u_7aed9706ebe7,38080,recife,PE
+cust_eea223de3d2e,u_2416c622d917,27342,campinas,SP
+cust_adeeb8f2d691,u_d43df9f8f3e1,84847,florianopolis,SC
+cust_09846cfef328,u_d9c787b076fa,71953,fortaleza,CE
+cust_99ee78831037,u_bad347efb7d9,71993,brasilia,DF
+cust_7fe3099e7340,u_457fe3889f7b,34957,salvador,BA
+cust_7f7c5aacf5bd,u_6033c96becab,22704,rio de janeiro,RJ
+cust_752f12eb3b9e,u_02d78e8ef5b7,66498,goiania,GO
+cust_132fab6b5b82,u_48ce9874d301,65519,porto alegre,RS
+cust_dfcf9dbbc759,u_0f5b6fd6b06c,71213,salvador,BA
+cust_2adc5675dfa7,u_e1e8613086c6,17100,florianopolis,SC
+cust_d2eb090ea225,u_af0e9ff42f33,95649,goiania,GO
+cust_6fc582440b6c,u_f42234ca201f,22899,goiania,GO
+cust_941d650b0f12,u_b83f0349e8f5,62772,sao paulo,SP
+cust_5c0a2bb69d1c,u_b599b54faa8c,54473,florianopolis,SC
+cust_dab43fa2efd2,u_54e9bb8eb432,42591,rio de janeiro,RJ
+cust_f7c3bf8be9a6,u_0be4e4d305f9,34931,brasilia,DF
+cust_597686229bdd,u_3d2b3c166019,68800,campinas,SP
+cust_58e910f59955,u_f19b3f6e3936,65296,belo horizonte,MG
+cust_9ad9ef79194d,u_419801ed28ec,46509,belo horizonte,MG
+cust_8120f6621f48,u_c1c59a628dea,42742,recife,PE
+cust_bb22b84f37fe,u_c9e7279400a7,68082,rio de janeiro,RJ
+cust_ab5df73d045a,u_3aeaeb30bb61,22833,campinas,SP
+cust_e92ff1830ff2,u_0eff313b3159,95477,sao paulo,SP
+cust_85c756a5be2d,u_2f213aa7ba37,11934,campinas,SP
+cust_b44b74e331b4,u_f400ecf0ea52,40982,rio de janeiro,RJ
+cust_f37320b6cc93,u_bfa6aba2138d,63269,belo horizonte,MG
+cust_a9005f8098fd,u_2d3242d6df8f,73092,recife,PE
+cust_888fe5846ca7,u_776fddf1bd81,62565,brasilia,DF
+cust_932b21cea2cc,u_021bcd8d11e1,31579,sao paulo,SP
+cust_ae1c4fe41d11,u_a90465c5ab39,10282,salvador,BA
+cust_d0db14a90d70,u_2fd1599370b7,44760,salvador,BA
+cust_9c90217db0f6,u_70d490e2477d,47388,recife,PE
+cust_a252c3e29f08,u_191181b173a1,82845,salvador,BA
+cust_fa04a18c449e,u_fe500c70a936,73788,goiania,GO
+cust_dd40804a0948,u_7c2e5be9b13e,34890,belo horizonte,MG
+cust_4813d751e474,u_d2c1f75a6499,38534,curitiba,PR
+cust_be9aade8a70d,u_43d79a3ad782,85914,sao paulo,SP
+cust_ba52acd3e57e,u_6987fef8e595,81066,florianopolis,SC
+cust_51e90b2a6deb,u_9bc7a599fe11,51104,sao paulo,SP
+cust_258f0a7b363a,u_33fe5c287cc8,16572,sao paulo,SP
+cust_c416485671f3,u_28b71386974f,72493,fortaleza,CE
+cust_717bf526fcb3,u_2e0ad67257e7,79615,campinas,SP
+cust_47cfe1e6f042,u_87b0301b8cdf,17455,belo horizonte,MG
+cust_fca13cc7338d,u_e1b96b7b0223,20500,campinas,SP
+cust_35c5981b22d2,u_3737ed69e6bc,18981,belo horizonte,MG
+cust_3edc72dcc3e3,u_d930b30ad68b,18907,fortaleza,CE
+cust_5cfe6d13d6d0,u_3448ce89a6c3,40828,goiania,GO
+cust_352de4d8f889,u_0ba491cdf214,25713,salvador,BA
+cust_c9b6e163870c,u_7c1e1d3db5a3,42271,fortaleza,CE
+cust_f44c0308e39d,u_6269e19ad9ff,87924,fortaleza,CE
+cust_4379871f9b44,u_c644afc06ab3,91183,sao paulo,SP
+cust_c7cd8e6b3137,u_a0d08d21218a,64948,rio de janeiro,RJ
+cust_b76b86e9bd21,u_63a74a09fcfe,86503,goiania,GO
+cust_ea86a418de08,u_3cce7b286781,78522,fortaleza,CE
+cust_5477a7c2bc69,u_ecd432a2e34b,44179,porto alegre,RS
+cust_bae284259007,u_4c641034b195,97782,brasilia,DF
+cust_ffffa29390b5,u_dd8ecf20f0a3,51180,florianopolis,SC
+cust_48116ca62520,u_e02a64f2b0b8,44814,brasilia,DF
+cust_032f3df115f0,u_fdeb15e33ffd,27154,salvador,BA
+cust_67e4da675dda,u_95345c2cde8b,94607,goiania,GO
+cust_86f9550080db,u_6b9b0c5147ec,69929,curitiba,PR
+cust_25d370b3b486,u_e9dd4074981a,19508,porto alegre,RS
+cust_0f322d4de428,u_30ae7966f5d9,70068,sao paulo,SP
+cust_db8af6a68ec5,u_9ea7d780ab9d,83792,fortaleza,CE
+cust_e1b539499c89,u_c98d920a69f8,19602,rio de janeiro,RJ
+cust_16103d6cae83,u_a91b94f70793,37938,campinas,SP
+cust_ecd6974ca54e,u_9ff5b7f56b79,44760,campinas,SP
+cust_c537a5de9820,u_55fcc8a7b269,55745,belo horizonte,MG
+cust_906de22b3378,u_9f5b7814b617,42018,rio de janeiro,RJ
+cust_00f7f982054a,u_22cdf8b78fdf,47353,porto alegre,RS
+cust_82068b29dcf3,u_7f6fd848fa00,67433,belo horizonte,MG
+cust_67d6f31dc440,u_5aaf37fbcbe9,49651,campinas,SP
+cust_4a6b2e740741,u_ca1d41b5ca0a,95717,fortaleza,CE
+cust_1f749d575860,u_962d44e6ba5f,11025,campinas,SP
+cust_40d3bf20e96b,u_04182bee1b2c,82692,goiania,GO
+cust_20e7bcf1f679,u_02add6f81b4e,96951,curitiba,PR
+cust_c2385ccf27aa,u_27e4cfbb9fd5,27601,rio de janeiro,RJ
+cust_e9f4753b093a,u_6ee1e4d012cd,25129,curitiba,PR
+cust_ce8f3c15d6a8,u_d128bc1f95f3,82512,rio de janeiro,RJ
+cust_ae9792f350c7,u_12806d5d60ae,45697,belo horizonte,MG
+cust_69ec91bb61a7,u_a72fe4311dda,89276,curitiba,PR
+cust_183fd0f4a429,u_933a2abc2246,54942,brasilia,DF
+cust_aa38a4f46de0,u_cdfb21ea5c21,93130,brasilia,DF
+cust_c120fd01597d,u_3b3f1763f017,76244,curitiba,PR
+cust_0a0d6e8ebe3e,u_3fa6ab5eff2b,42914,recife,PE
+cust_6c9f3336b3fb,u_c6543bc6bdb2,22097,sao paulo,SP
+cust_f1b0bfbd8638,u_2a4a6a2e9f4d,65518,goiania,GO
+cust_69c10081db2d,u_c89f03c9950c,15778,curitiba,PR
+cust_2a298bc6fb21,u_098e0aa15b17,53719,sao paulo,SP
+cust_25c91c4f5d62,u_6e6534ad20e2,93507,belo horizonte,MG
+cust_52aef9c50eb3,u_23d9eb1cd763,31178,curitiba,PR
+cust_649ac98f57bf,u_322f322e9bf9,67912,florianopolis,SC
+cust_1bc4a47db323,u_3c53c58238bc,66057,campinas,SP
+cust_1243df680c4d,u_c2ea92ea2946,11267,campinas,SP
+cust_f05dcdee3685,u_381dbd783c62,19862,rio de janeiro,RJ
+cust_d9642dbf366f,u_58821d2d2182,29536,florianopolis,SC
+cust_ece55b9cb3d3,u_00fc64a4d3d0,14722,campinas,SP
+cust_314b4c182f74,u_8f2d3d65315b,86350,porto alegre,RS
+cust_691cd21f5303,u_f79e8ad2e13e,29410,campinas,SP
+cust_e6a2be472480,u_fed5a5a5842f,26704,salvador,BA
+cust_875be1acb298,u_12f5e03b0933,50404,sao paulo,SP
+cust_745e5fa39ed1,u_e4775cbd2c0a,15229,porto alegre,RS
+cust_cf8ad0c38bd6,u_3379da5c9caf,37535,porto alegre,RS
+cust_c448a59aa1b0,u_da4517c804bf,42706,goiania,GO
+cust_0f844f6e01bd,u_9bcecae1f3a5,23473,goiania,GO
+cust_ce3889064871,u_89e7e503072d,83385,porto alegre,RS
+cust_ba6621c17f52,u_4e03cee7e9a8,91351,salvador,BA
+cust_e4a316be15ec,u_b8ef1a4c6eb2,30257,florianopolis,SC
+cust_3429465cebb6,u_c4fd7964a16b,31299,brasilia,DF
+cust_674a5f7b9853,u_958d50acd337,64040,belo horizonte,MG
+cust_a238d33b6eb4,u_965d3ebd289a,33509,sao paulo,SP
+cust_15d941363e95,u_0517b042b27f,53540,florianopolis,SC
+cust_5007bf0efea9,u_3ac2864d3aac,97806,salvador,BA
+cust_9f43eed300c1,u_812d1ad9d7ae,42527,florianopolis,SC
+cust_a5be744a8a13,u_1de960492500,30866,curitiba,PR
+cust_8251db212978,u_dd02398a3a0a,24168,florianopolis,SC
+cust_1f216ddaf4a4,u_f15cc7e159ef,15075,salvador,BA
+cust_35352081c317,u_34ddb4ca1753,39154,recife,PE
+cust_96f09909b1ee,u_1c41bf8cd1a9,70332,brasilia,DF
+cust_d0b93a462f7e,u_0cc04f253d2e,50001,porto alegre,RS
+cust_129e4138e854,u_618020338041,39219,brasilia,DF
+cust_6f9cb4f89730,u_617ee0f4a3c0,96511,sao paulo,SP
+cust_eb91d78ec3fa,u_6ebd634bd076,62227,brasilia,DF
+cust_d7f141885814,u_67f591510f0f,46517,porto alegre,RS
+cust_661d34c3c2b2,u_e89d309779f1,46585,rio de janeiro,RJ
+cust_39042e3a3949,u_7e5042891826,94080,porto alegre,RS
+cust_ef50f6041070,u_371e936169aa,62386,campinas,SP
+cust_7851ee5c08f8,u_3ac507e42694,80282,goiania,GO
+cust_a880f848902b,u_953fcd4bef8c,13617,porto alegre,RS
+cust_8c565a4fe936,u_2c8a0a3eeee5,44237,rio de janeiro,RJ
+cust_d1562117e340,u_8d2d22926f7c,86099,belo horizonte,MG
+cust_6c87c7afe6ec,u_7c43fddc8fdc,15014,curitiba,PR
+cust_864cd4866626,u_3027efb2462d,88193,rio de janeiro,RJ
+cust_cd45fa605c42,u_73727ebd8334,55309,salvador,BA
+cust_49332fcd16ff,u_fed227e5e9e6,51114,florianopolis,SC
+cust_a8ac8d47b50f,u_6f44fc47a00c,89457,salvador,BA
+cust_860c0a95c5b3,u_ee2bf77a5b8e,25157,campinas,SP
+cust_a00742987dc5,u_631a98123aaf,85574,salvador,BA
+cust_7193df539a71,u_21b002c46ce3,43386,brasilia,DF
+cust_c35c1c976f3e,u_d089ebc62c24,67154,sao paulo,SP
+cust_9749c9bf0613,u_29d21f89033c,78146,sao paulo,SP
+cust_14d116e026da,u_c7ce3007684c,97900,campinas,SP
+cust_9cf74b6e2999,u_84a02c0ad68d,57739,brasilia,DF
+cust_1bdad0358eec,u_e544b79be357,19171,salvador,BA
+cust_08688835cb60,u_067d2a512021,53279,goiania,GO
+cust_f42eea915278,u_85513ecbee3d,51145,fortaleza,CE
+cust_7d86266ec506,u_bb0f986913f0,26334,goiania,GO
+cust_4c33cf680f62,u_2ec938b43079,49363,florianopolis,SC
+cust_615220d71dbd,u_6b9bed7dbf6e,50538,campinas,SP
+cust_cb239da33ae2,u_4aa6c7e72f66,63528,goiania,GO
+cust_7fc125f999ed,u_82bef4b87b94,62743,porto alegre,RS
+cust_95ff326371a9,u_0a2354a811f1,48752,florianopolis,SC
+cust_c9d298043881,u_a8040f5121bf,26683,campinas,SP
+cust_cf2577ac9c5b,u_1cca00b56ecd,65108,brasilia,DF
+cust_c937075bf451,u_eac8041a3827,59695,goiania,GO
+cust_a63312b14501,u_2ef47cf28058,32810,goiania,GO
+cust_874c2533c33d,u_4c7574fdd54f,84593,fortaleza,CE
+cust_7291784644a4,u_a2d43db923e5,63225,curitiba,PR
+cust_00d88ccef9c1,u_194a3352f1d7,10053,campinas,SP
+cust_4ebffa73eb52,u_9f02ec97a698,47606,curitiba,PR
+cust_f376de4932f6,u_ba0778598a42,66346,brasilia,DF
+cust_d1946734884a,u_0c4ffbd59249,89516,fortaleza,CE
+cust_0de73f79d6f5,u_744a8001214c,52237,goiania,GO
+cust_d2588981d1b5,u_dc1f4a442836,67905,recife,PE
+cust_9669edf339cc,u_284443514651,98555,recife,PE
+cust_31990de55e77,u_47a0162cde50,77000,brasilia,DF
+cust_174c8b72b985,u_719f6062676b,32241,recife,PE
+cust_b20017becec5,u_bc09adcf04a1,21114,goiania,GO
+cust_a18960590e9d,u_2f65744dbfb1,77561,curitiba,PR
+cust_751404e352e5,u_52546c5fbc00,92960,goiania,GO
+cust_81db0e8866cb,u_a595c34d61a4,53933,fortaleza,CE
+cust_2bee249964a1,u_b12f54ba97a9,40784,rio de janeiro,RJ
+cust_8f311ba01b22,u_73377f243a9b,50687,goiania,GO
+cust_7505c9ac1234,u_7f68edb5eb9a,36100,brasilia,DF
+cust_b821f61a8a62,u_11c076a1f232,13201,belo horizonte,MG
+cust_1732c648b796,u_c8b89b985e47,42092,sao paulo,SP
+cust_b05759ef06a1,u_715f830c76b7,90120,recife,PE
+cust_a6101678229b,u_e81045466aaa,69692,rio de janeiro,RJ
+cust_8bc8776952ae,u_8703a67f7be0,92544,salvador,BA
+cust_9d535817b8dd,u_fb5d831cf2ca,35485,fortaleza,CE
+cust_cce15e674256,u_3543d264c40b,60328,florianopolis,SC
+cust_0f9a53b86b96,u_18ef6e63e0ff,62383,recife,PE
+cust_cc56a9704141,u_91e205a4c87e,29342,brasilia,DF
+cust_cc2eee483b78,u_a5f77ee644e7,10726,goiania,GO
+cust_aa479975d444,u_3cb4c7ff8146,65724,rio de janeiro,RJ
+cust_12e4ebd01610,u_469150671f6c,33053,brasilia,DF
+cust_29835ca7eee8,u_9658d66b2c46,77889,florianopolis,SC
+cust_69538e3ae427,u_fe8c53af444e,16582,recife,PE
+cust_23f7903052e3,u_3d9bfcfef599,42662,campinas,SP
+cust_b7718413ef85,u_10ab7a8fbcab,69829,rio de janeiro,RJ
+cust_3f34a50496af,u_c2c79477b0f5,70901,belo horizonte,MG
+cust_41a1fe32bb35,u_1b2b92ae4936,79616,goiania,GO
+cust_fd9ca79d1671,u_3065b28a05e3,88047,campinas,SP
+cust_4bb54c51ba6b,u_661d714d0549,68008,porto alegre,RS
+cust_90e8d601e9ff,u_241cecd67d80,76162,fortaleza,CE
+cust_ed7d8dd0d372,u_b27ddb72d014,81810,salvador,BA
+cust_ec65b1145466,u_7fdb3ff33e4b,30861,recife,PE
+cust_f674c790f40e,u_65fc8fa1f8be,72216,florianopolis,SC
+cust_5043764f83e5,u_415e86f64ca2,43972,recife,PE
+cust_b5d0fe9a8efd,u_dfecbfa0f3d6,93579,brasilia,DF
+cust_9e471d6b8ed0,u_c1bbaa642f1f,78327,curitiba,PR
+cust_031f95232110,u_d3040d66f321,92149,recife,PE
+cust_2a93afd7873c,u_f61e1af27ab7,45992,brasilia,DF
+cust_14081106cca9,u_a91069a255e5,20155,recife,PE
+cust_cb6f4df11990,u_9a8fec3360ed,47450,florianopolis,SC
+cust_00364a02f001,u_9521648110ad,45614,brasilia,DF
+cust_6567eef13118,u_2ff8c6ba31fb,51904,porto alegre,RS
+cust_fd02910f02bc,u_6f38de34ea37,20561,campinas,SP
+cust_f4e0530a16f3,u_6394285e47c6,29769,belo horizonte,MG
+cust_e43458fef1d8,u_8c07675f4edd,60205,brasilia,DF
+cust_4b8aa17664f4,u_5116625d0d98,30028,florianopolis,SC
+cust_5aad51294cf3,u_8f26100b9236,38043,florianopolis,SC
+cust_c235af84e7c8,u_12a10b1bb811,64377,rio de janeiro,RJ
+cust_3dc5ba4aba25,u_6d66f3c7d44f,53369,salvador,BA
+cust_fc4537ebb96b,u_df4c77d87c5b,71069,campinas,SP
+cust_238f66c1d56b,u_5fb48b60e4c4,18161,salvador,BA
+cust_f23b2c55df3e,u_f073177da582,65069,brasilia,DF
+cust_6ca78ffb1c8a,u_2bb4d4085a07,86556,salvador,BA
+cust_2de8517762c5,u_e42df931b865,12560,florianopolis,SC
+cust_ee5c13eb7f9b,u_873bab4736a4,59857,fortaleza,CE
+cust_06a98c97a3c9,u_d41ac85ca8ae,10772,recife,PE
+cust_d27f7e1df052,u_472ee3ecd536,49139,porto alegre,RS
+cust_67153b8d183c,u_ec6f62d97e7e,64921,salvador,BA
+cust_2cd148ff2c9c,u_d1517df23ec5,81582,campinas,SP
+cust_5c2db12e966e,u_cfb8d6af0a4b,38906,fortaleza,CE
+cust_93f666ae47a8,u_e23d823d5701,38760,recife,PE
+cust_a0b385bb6a25,u_7bebc6c03546,67125,curitiba,PR
+cust_9bea874e98d2,u_c30c49b6f5da,13804,recife,PE
+cust_e8f825b4e0d5,u_3a646f1478d3,54057,salvador,BA
+cust_f61ee30e97ed,u_76e65ac782c7,99016,goiania,GO
+cust_144db747af2d,u_5979a50eb15d,31632,salvador,BA
+cust_6f6fe71edcff,u_b2195ddc4220,26728,recife,PE
+cust_46865a5fb765,u_254b44e86a38,80008,fortaleza,CE
+cust_7f332116a9d2,u_449dcf51534d,61645,sao paulo,SP
+cust_39d091f6c97b,u_2c8042358e78,83975,fortaleza,CE
+cust_a9621dea0789,u_0252388e1c49,13552,goiania,GO
+cust_4655b785b974,u_dc9fc4735aa3,94246,rio de janeiro,RJ
+cust_a3d4b5dfe859,u_2cb9ee3251e1,27786,salvador,BA
+cust_44ea83003e38,u_f86cf3ddbb91,33819,recife,PE
+cust_06b01d607363,u_66011b23c8ef,44099,sao paulo,SP
+cust_e3bc9d126c0b,u_c095c6cf808d,52906,salvador,BA
+cust_38c99fcda10d,u_6fb2c3e8f253,69598,brasilia,DF
+cust_8bae7a16a5e6,u_3c1ac90d42fb,54236,porto alegre,RS
+cust_9a5d672244c1,u_df4d988b78f9,46471,salvador,BA
+cust_39c83d9dbad2,u_21549f6ef19a,43065,salvador,BA
+cust_2126b39473f4,u_45dcbe72b6ec,71644,rio de janeiro,RJ
+cust_9703b1c06f95,u_f97a232b8d0e,80702,sao paulo,SP
+cust_2dad774aec0e,u_0273af89e5c7,55870,sao paulo,SP
+cust_a50da8ed1f3e,u_954f86bfbbc3,95215,brasilia,DF
+cust_bfe4a1f08731,u_9fea5556e739,95426,rio de janeiro,RJ
+cust_173c76634fe7,u_1f713e30dc21,14067,sao paulo,SP
+cust_1c45fc23c87b,u_3f0d1a359e7b,36130,brasilia,DF
+cust_63ba41cf97fb,u_5d8c58f12e54,91439,sao paulo,SP
+cust_1fe0147ad6a5,u_e73a6c2e30dd,41266,belo horizonte,MG
+cust_ed6de33c778d,u_2353f9b7c929,72070,belo horizonte,MG
+cust_911d6a2466b2,u_68d3f715af86,24993,goiania,GO
+cust_1cf23681a8b9,u_0fe5968d5dab,38569,fortaleza,CE
+cust_f8cd3152d080,u_a89e9c132467,43586,recife,PE
+cust_d0d3135606d7,u_08ab71b3f465,31992,porto alegre,RS
+cust_b5ec95da8765,u_f86b1563cbe2,89593,fortaleza,CE
+cust_266ea1b7cf07,u_26208503f90b,25012,florianopolis,SC
+cust_628df5a5b400,u_cdf4b63b3f31,50768,belo horizonte,MG
+cust_376e217e01a3,u_f471cbfcdb16,85849,rio de janeiro,RJ
+cust_33f783f78738,u_b7104fb7e128,50888,sao paulo,SP
+cust_b54178859cf5,u_7127549b01b7,98781,fortaleza,CE
+cust_1f78398ccbf7,u_14fd42de975c,61990,salvador,BA
+cust_74a91c71a0f2,u_c9ecd6b03707,35995,florianopolis,SC
+cust_559d4653eeff,u_d2364223a4a7,87607,rio de janeiro,RJ
+cust_ce9f452df234,u_65edca87e57b,92213,florianopolis,SC
+cust_8122e02203de,u_1235c7da3caf,23356,brasilia,DF
+cust_d74c66576573,u_10cd27840482,49529,florianopolis,SC
+cust_dba5127b7acc,u_2f221363fdf9,88697,goiania,GO
+cust_da1b58513e8d,u_53c86e3c5d20,84177,rio de janeiro,RJ
+cust_86dacb69fe01,u_d8f7d413ba62,55508,sao paulo,SP
+cust_6dff7d9fe016,u_57ab32524592,66148,campinas,SP
+cust_f5585e3325f9,u_39c7c805e6e9,58571,goiania,GO
+cust_dd074afd03c7,u_634477934fda,76317,rio de janeiro,RJ
+cust_a48b95b8f4bd,u_c40babe5ae84,54725,goiania,GO
+cust_34f3cdbf4a29,u_cd008060f0f2,65057,sao paulo,SP
+cust_68c9a3305f40,u_9111ecb46363,23833,recife,PE
+cust_bfa9401d6385,u_1ab2f1c7f243,57472,salvador,BA
+cust_adae92161620,u_3b185c567894,70258,goiania,GO
+cust_e17be1fe67b0,u_7663fcb0b679,30052,florianopolis,SC
+cust_a7dc35da9fe3,u_4fc966755509,33086,salvador,BA
+cust_955f9d5224f5,u_ea9aa8ca9b84,78386,florianopolis,SC
+cust_a4ddff326986,u_d2ba09fb9ef3,45400,goiania,GO
+cust_5f0baab70aaa,u_0e91546451a3,80539,fortaleza,CE
+cust_e59f21b9b5d4,u_97abd85d029a,70931,recife,PE
+cust_2f8349e0f566,u_97dcbb02ba12,87656,salvador,BA
+cust_43031f1e37e1,u_069ca2b5b7cd,52245,curitiba,PR
+cust_000aedfc0b7c,u_cdfac2005a71,21359,brasilia,DF
+cust_7d69f6d92f05,u_a63107bfede0,69087,curitiba,PR
+cust_5081ab222f26,u_40059a2b4faa,70910,brasilia,DF
+cust_3eb4f430f241,u_f20436a66417,89997,fortaleza,CE
+cust_ede577684391,u_5ea5dbc97d82,59674,goiania,GO
+cust_23d8c004251f,u_14c8f990f25a,13761,porto alegre,RS
+cust_3e96ee37c232,u_d70b0feb1624,52600,recife,PE
+cust_bb3ac5da160a,u_a754d8d9a3bb,73904,belo horizonte,MG
+cust_e2353efc51b0,u_c5cbf8ad84da,56507,brasilia,DF
+cust_7df754ed9e07,u_54f5e3d0785e,54608,curitiba,PR
+cust_9a78b423fe24,u_3dc5a0637d6c,88139,curitiba,PR
+cust_64e06f037a41,u_eb965b31d710,46211,florianopolis,SC
+cust_c829f0aae926,u_19f9e5413807,11330,campinas,SP
+cust_c645d6bad5b2,u_d09d814add72,35042,campinas,SP
+cust_d600b044edeb,u_24d7b87434cb,41635,rio de janeiro,RJ
+cust_0734dc7c5440,u_d537daee9eab,63271,florianopolis,SC
+cust_3a8a98ed063e,u_ae7ec1a1efd3,82768,recife,PE
+cust_075b2cd33a20,u_71bfb98c0a85,72402,brasilia,DF
+cust_7647b4c5bc9c,u_2539ea5a19b9,74332,goiania,GO
+cust_3bfc1a5a60ea,u_34ab16a73931,12260,recife,PE
+cust_536c09a321c6,u_fd0ffaa3b680,48566,rio de janeiro,RJ
+cust_2f3ccabefc08,u_1be221306053,63005,brasilia,DF
+cust_3ea1639f0612,u_9609770b4ddd,41890,florianopolis,SC
+cust_ff6b32c11204,u_4d473c624c3b,97026,curitiba,PR
+cust_8dc63e9127df,u_b81334e518da,58368,fortaleza,CE
+cust_430de5927143,u_fd7fb6cc81dd,82544,recife,PE
+cust_bd003191718e,u_f07cf0e2425e,55056,campinas,SP
+cust_6cec7a45e388,u_75f579f935af,82140,salvador,BA
+cust_ea5e7d872417,u_9bfab48c20f1,56112,porto alegre,RS
+cust_4ab47d339df1,u_165659d52973,69473,florianopolis,SC
+cust_785aad8ba239,u_f4a112f7e0c9,50189,curitiba,PR
+cust_0949f2fbd494,u_31798b0612e7,40217,curitiba,PR
+cust_7149e7ca69ba,u_32648f0024a9,35242,rio de janeiro,RJ
+cust_dc13aead0e58,u_00b6f1af2c8b,25670,porto alegre,RS
+cust_35c8e6db3323,u_623c009a21ed,80236,florianopolis,SC
+cust_e499baed88a8,u_fff8ef134fb0,34267,florianopolis,SC
+cust_62c51da99792,u_e04854432dff,38361,brasilia,DF
+cust_de7f123b5c0d,u_e3d8eb3ad93a,73464,florianopolis,SC
+cust_ef9c2f033367,u_1b865913af83,87278,curitiba,PR
+cust_e25f3d787585,u_6c52d5287c03,88222,campinas,SP
+cust_71a4aac45b13,u_446daa38c4e3,23176,curitiba,PR
+cust_2cc824e31ca7,u_2c36c44766dc,48829,brasilia,DF
+cust_a7e6e0869b3d,u_9fcdfb5c3a23,57301,brasilia,DF
+cust_8b032f3d4233,u_fd3fd631cebf,49618,belo horizonte,MG
+cust_9cd825e8320b,u_9ccbea66aebf,80010,sao paulo,SP
+cust_0c97db9fd9a5,u_ab70ff5320ee,45954,belo horizonte,MG
+cust_b231d34c02a2,u_2ee529556b1f,17146,sao paulo,SP
+cust_971f6a990f14,u_8db12bf538a4,48290,campinas,SP
+cust_2b0fe5255b1a,u_ebffd334d371,26551,florianopolis,SC
+cust_15e2346a6f57,u_f3755ac664a1,74340,goiania,GO
+cust_b36367607ae3,u_8027675c237a,11607,rio de janeiro,RJ
+cust_49c81c4fb04f,u_96754c267bc4,47268,fortaleza,CE
+cust_76a520f10681,u_bea863613423,72746,recife,PE
+cust_1e6ea11363eb,u_16188296d962,54657,recife,PE
+cust_415bc60eac48,u_149309389335,16734,belo horizonte,MG
+cust_c0646c1fb714,u_2fe98af8677d,72616,curitiba,PR
+cust_b60b9287e420,u_81b3f7d24e28,18564,rio de janeiro,RJ
+cust_73d754c96fb1,u_727bebd443ad,74454,salvador,BA
+cust_bb77000849ab,u_f001d8dbebde,85631,rio de janeiro,RJ
+cust_c08bf64a1145,u_b4ddc936231b,99974,goiania,GO
+cust_0442d1eddc82,u_c2e8a3dd1686,29887,sao paulo,SP
+cust_270024e6213a,u_e5b62458a41a,83772,belo horizonte,MG
+cust_b6b63747a6bf,u_e9d9fc7a8e9b,21164,curitiba,PR
+cust_a7800c884a62,u_c21a302a01dc,25525,brasilia,DF
+cust_6d751988aeaa,u_3beecfe6759f,64548,campinas,SP
+cust_c698f31b327f,u_69974eed41cb,88135,fortaleza,CE
+cust_d6a66142031c,u_00b3551c90fe,39581,fortaleza,CE
+cust_815d93a4edd9,u_86e41c397a7a,59856,campinas,SP
+cust_fff668daece4,u_5007d01b671f,68028,recife,PE
+cust_2dc549603808,u_7450454b7dac,87139,curitiba,PR
+cust_fc86bbefd7ea,u_00ad11745109,50026,salvador,BA
+cust_ab91b0792629,u_ed41df56c377,91399,fortaleza,CE
+cust_cc534eb9b4a1,u_550f935e9ea0,89905,sao paulo,SP
+cust_b9fd94142337,u_dc5d254d4d5b,23006,florianopolis,SC
+cust_79f2dc823a4a,u_7701cd804ee5,91987,brasilia,DF
+cust_4c1c3668e7b7,u_9bacab2c0af5,44687,brasilia,DF
+cust_ae0b30962d0f,u_931c3282373b,20641,goiania,GO
+cust_0e5918e9dcbc,u_52e1a994e6a6,41439,belo horizonte,MG
+cust_a81c984e9c38,u_8d6b2c3bcb9c,82350,belo horizonte,MG
+cust_fa85e71a20e0,u_01077be5c4d3,30517,rio de janeiro,RJ
+cust_4bba1dd3b6bd,u_4618e986711b,63545,sao paulo,SP
+cust_c1208d2f3d39,u_f3c0a0d51941,87832,recife,PE
+cust_4fbebd6c9a2c,u_d1a3219b1d68,48175,recife,PE
+cust_89cd855c848a,u_eea45f032a8f,40340,sao paulo,SP
+cust_3bd290474ba9,u_10df55d6aa22,47056,curitiba,PR
+cust_952823c0de77,u_a6ae4fb796d9,69510,florianopolis,SC
+cust_ecca410905f1,u_62966924742d,40595,rio de janeiro,RJ
+cust_e235fbdcb92b,u_23444a330794,91927,curitiba,PR
+cust_4e244da62a1d,u_9fa86e1b45ad,96662,fortaleza,CE
+cust_4b0f274a237b,u_bbb4c098a01b,65723,brasilia,DF
+cust_adeb0773c82e,u_d8d12131bb7d,81376,rio de janeiro,RJ
+cust_b7930e93abeb,u_5fa4333734e0,94886,brasilia,DF
+cust_818073bab825,u_a8eb6b0feb0c,44816,belo horizonte,MG
+cust_faef3b1172cb,u_f8fd4ce839d8,19359,belo horizonte,MG
+cust_db4465e9f9cb,u_d979ac3980af,31747,sao paulo,SP
+cust_9873e52701c3,u_b19545cb8685,87993,curitiba,PR
+cust_cb07e81271f9,u_1edc213ee455,84607,florianopolis,SC
+cust_4d310819e43e,u_9c6139d7f618,67560,curitiba,PR
+cust_6358f9ba8451,u_2b6f3f9b65f6,71433,rio de janeiro,RJ
+cust_8b321273aefb,u_9e9dbae06525,49857,florianopolis,SC
+cust_837c7a06d076,u_d1a175dce1f8,62757,florianopolis,SC
+cust_ff3953b4c5ec,u_b721a5f51f3c,75597,curitiba,PR
+cust_00d056e01404,u_b88a376586d1,74722,campinas,SP
+cust_6cb4e1b77971,u_970fdebe1972,20543,recife,PE
+cust_8c8f5ff2d8da,u_e8ea66fda4d9,15224,fortaleza,CE
+cust_738741bec735,u_b6edd27e5d18,52247,salvador,BA
+cust_b3ddd7eaef0b,u_db13d6fd6efb,42816,fortaleza,CE
+cust_17451b644ca2,u_fe8d56252c07,21970,sao paulo,SP
+cust_86535cab92c7,u_e033f23c601c,98381,brasilia,DF
+cust_639ae97ad65f,u_5b959543da05,86955,fortaleza,CE
+cust_a79b7d5edfd5,u_88d485c3bb3c,98117,sao paulo,SP
+cust_8e75373a7712,u_2fda92cfbf66,85529,curitiba,PR
+cust_5db98ba1aad0,u_1aee02367c71,32962,sao paulo,SP
+cust_105c026ce0be,u_e329211cfe35,78021,recife,PE
+cust_7ebcaf0b0f68,u_515ef5b72c8a,67963,goiania,GO
+cust_fcf3782f3481,u_b38d59671697,33788,curitiba,PR
+cust_3d794223877d,u_852af656c120,67132,fortaleza,CE
+cust_cc2e8ee50590,u_2adc0e3e0ec5,74451,goiania,GO
+cust_81d6f7584263,u_9f972cacab75,71605,rio de janeiro,RJ
+cust_2161fd351b8a,u_13ff267422ff,63523,porto alegre,RS
+cust_f08824fe4cc4,u_89d59e958aee,52081,porto alegre,RS
+cust_c9f400949add,u_df72ac9761c4,23710,goiania,GO
+cust_ca6ba2b785a2,u_4a5eb89c86a4,53228,belo horizonte,MG
+cust_97616af23316,u_98cb9acfade9,74942,salvador,BA
+cust_7eefa48de9d7,u_e789b7683955,96846,curitiba,PR
+cust_5413218372d8,u_c5d73a5e187e,82102,salvador,BA
+cust_afbaa975447d,u_45dd2a49b15f,69614,sao paulo,SP
+cust_1f1e1195ad63,u_7170e1a3df81,51224,rio de janeiro,RJ
+cust_2036674a513d,u_3936f5afa534,52372,curitiba,PR
+cust_aba25a790301,u_90d49937fe8e,62976,rio de janeiro,RJ
+cust_53be0e14348c,u_dadf804256b7,10150,campinas,SP
+cust_400ada59bc9a,u_0808e6ecfd54,81118,goiania,GO
+cust_89a4a912c1cc,u_e7da7ab271a0,64165,recife,PE
+cust_6427bbdaca49,u_8cf1c519ae17,34586,sao paulo,SP
+cust_f0c345b2597d,u_7af118feb663,57419,campinas,SP
+cust_cf9f68c6797e,u_86a5cd45a023,75338,fortaleza,CE
+cust_82d6f79d42e3,u_44c67b456d13,67939,goiania,GO
+cust_bd79be21695b,u_5597d00f7753,36680,sao paulo,SP
+cust_4d79c718f723,u_0913168a62f0,81987,curitiba,PR
+cust_6cb25c006f82,u_a437ccd18410,47752,belo horizonte,MG
+cust_f2c823e83c45,u_6c2c21d4e4b3,73532,recife,PE
+cust_bb5412b88cad,u_77f4d1435c92,13783,rio de janeiro,RJ
+cust_9997ffde36bf,u_abdee7b2be51,89806,goiania,GO
+cust_2a7d42f4a145,u_1667f9d54d01,30758,brasilia,DF
+cust_d3fe13f6272c,u_bcb2bcc769e1,82199,curitiba,PR
+cust_6f753f242e21,u_679cd89fc9a7,82384,sao paulo,SP
+cust_0e2ad3104967,u_409485718de9,22217,salvador,BA
+cust_e4935ddf2521,u_a523dd1b8019,24871,brasilia,DF
+cust_4ec1b7f4b61e,u_73e7e7a9fb46,25396,recife,PE
+cust_9ba78eed8818,u_f43ebdefa98a,30181,goiania,GO
+cust_9f13db204a77,u_1d7c94b3e1d8,48254,recife,PE
+cust_601070669fb3,u_ead865c51aa4,45838,campinas,SP
+cust_1a264a1374f5,u_dac7900c0979,73242,salvador,BA
+cust_1518ccc91beb,u_1a7a989d76f5,41946,recife,PE
+cust_3c33dac7f40e,u_1de36334e99d,82255,recife,PE
+cust_aabf61c1fb2e,u_c979a13d473c,60277,belo horizonte,MG
+cust_44e671d69f7c,u_0c28f61b1a42,88561,brasilia,DF
+cust_178280b36307,u_5459e6521ae5,27892,campinas,SP
+cust_8af7406e4de3,u_3d69e8c3146b,46208,rio de janeiro,RJ
+cust_fe53de5021cc,u_920569f8b36a,54548,salvador,BA
+cust_dfc1065ce77a,u_ca9826627546,45018,campinas,SP
+cust_80ebf00bd986,u_f785e25be6fc,47072,sao paulo,SP
+cust_315b847c597b,u_83da9093379d,49132,florianopolis,SC
+cust_d40ed3347092,u_8e94bb39559c,86011,fortaleza,CE
+cust_61054641709a,u_09fdff90c316,74178,goiania,GO
+cust_878435d6ae3c,u_07ab8641b6c9,68529,belo horizonte,MG
+cust_c56081f9c1a9,u_23b184a35fb6,73483,campinas,SP
+cust_e7d29b2b6ea0,u_8598743c2b71,53573,porto alegre,RS
+cust_5dc1ff89eaa2,u_9e547b27ad6c,81228,campinas,SP
+cust_1f6b18f63a72,u_10a641239f5f,69682,salvador,BA
+cust_4f130c0eccd7,u_cf5bb5af4d15,34727,porto alegre,RS
+cust_b0ce1195ce76,u_507095d9444b,41300,florianopolis,SC
+cust_0b6542bff5cf,u_7be62240fa41,60196,fortaleza,CE
+cust_83730de3b915,u_c13cd9da34f8,63841,brasilia,DF
+cust_867fb5e878db,u_95f450250147,51704,sao paulo,SP
+cust_71e9006c3815,u_3974ba538e8d,71993,florianopolis,SC
+cust_d0a477db6baa,u_4d33698374f2,59968,florianopolis,SC
+cust_85544543cff1,u_90a74d2c6945,96991,salvador,BA
+cust_3bc529124b10,u_94f846dfdb90,29936,goiania,GO
+cust_a90df7d8841d,u_6d9537a3b8dd,14852,recife,PE
+cust_52515c325355,u_f6d09c99905b,75836,belo horizonte,MG
+cust_9b9722908b8e,u_3420289054a4,53515,fortaleza,CE
+cust_b7ab5365ebf5,u_28d38f74b060,67711,rio de janeiro,RJ
+cust_1bb3e23cd33f,u_f66ce3b0c357,78937,rio de janeiro,RJ
+cust_9f12776937c7,u_78b4612488fd,12011,recife,PE
+cust_dbd76abee77e,u_53b710c7955c,28894,florianopolis,SC
+cust_2feba67ed4e7,u_616a3254950e,95823,salvador,BA
+cust_9b30da2994c6,u_e9a36f96844c,19807,belo horizonte,MG
+cust_13a1edf73bdf,u_243b96d720d7,44737,recife,PE
+cust_d9a194524594,u_c9fb2e10040b,91691,porto alegre,RS
+cust_9420217a03ee,u_4bba8513d2d3,62098,florianopolis,SC
+cust_16026bdc4fa4,u_7de7f0f47295,20527,goiania,GO
+cust_5837a5de21d5,u_f5a5dab4fe8e,98389,porto alegre,RS
+cust_2736e18f4c15,u_5c8a408931fc,59808,campinas,SP
+cust_9258646d2ab6,u_9a3289e92fcc,92155,porto alegre,RS
+cust_6f3e1c15ea30,u_521fe069fe02,73956,florianopolis,SC
+cust_139cb14a8929,u_4a2a6c12c4b5,14705,campinas,SP
+cust_e6b665d27262,u_3de1551631ef,18968,fortaleza,CE
+cust_7906ecc8028c,u_c3c075dd0ac8,92727,brasilia,DF
+cust_d0841c676a04,u_677eab8e7cd7,47667,goiania,GO
+cust_2186b2d7cdd3,u_caca123715eb,21846,brasilia,DF
+cust_c0d516cb8b88,u_9c48350104e9,22903,salvador,BA
+cust_b001c466dfd5,u_ad5e819d2620,23173,goiania,GO
+cust_e7283cdabfb4,u_d14fd1ce47d3,31805,recife,PE
+cust_689df94aebae,u_b78b7f9142b6,49251,florianopolis,SC
+cust_4d0e5af37798,u_ab4dba651e8f,16028,sao paulo,SP
+cust_25eb91e3b7ca,u_6d3fdacf9a5f,17355,porto alegre,RS
+cust_910ddc6aa03f,u_3ee5d7b1b478,56984,curitiba,PR
+cust_037be9c416d8,u_123f64ecc8a2,66450,porto alegre,RS
+cust_c531702aba20,u_6f7b041bd8d3,42007,belo horizonte,MG
+cust_ffaa0148ebbb,u_e83a5b69d93f,64008,campinas,SP
+cust_d5b6d20b4055,u_0577043c881d,99364,fortaleza,CE
+cust_47c6f5b94df3,u_579d3b596f9d,32280,belo horizonte,MG
+cust_97c25f4bbb9b,u_2362f2d3c077,20350,belo horizonte,MG
+cust_2579d6b4c330,u_2a5c1713d415,60140,fortaleza,CE
+cust_e26a0e718e92,u_d9ea9554c1ea,99539,fortaleza,CE
+cust_8aa57d61da37,u_3578257b0048,75230,brasilia,DF
+cust_f1ed9a8d3de4,u_fed1864ee415,28758,fortaleza,CE
+cust_a793951e53af,u_5cb688cc2423,70443,brasilia,DF
+cust_3121a4e6e230,u_a4946cb9f991,43289,goiania,GO
+cust_3413902bc203,u_a08f6c10ccbb,43466,recife,PE
+cust_db116bd7c4b4,u_9a4bb0302eaf,11231,goiania,GO
+cust_776f26e85e96,u_42ab54957c69,47700,recife,PE
+cust_58e16bb5fe8f,u_12a714ec0fc4,81643,goiania,GO
+cust_2f0fa9afbe17,u_827a060d2b83,19681,belo horizonte,MG
+cust_5c182f095ce8,u_25d7a57e03d1,55293,recife,PE
+cust_773749fd56bc,u_671daf9a0e84,49210,fortaleza,CE
+cust_bda9084beddc,u_d1b7d3f10f31,65615,goiania,GO
+cust_3dc429e0a3a3,u_87b9ca2032c5,42780,florianopolis,SC
+cust_5321a036d4c7,u_2df2289c5ed6,49599,recife,PE
+cust_74cf6548b3de,u_c91f722822cb,60422,brasilia,DF
+cust_cc6d20d3a3b5,u_3d4b15be8ede,23979,recife,PE
+cust_27f4b745f704,u_1985388c310a,59986,brasilia,DF
+cust_4405c2ed1c3d,u_c0e24d458e12,57049,fortaleza,CE
+cust_a16b2db1de48,u_b8b211694dea,48780,fortaleza,CE
+cust_f84ffec3b484,u_a98766834d78,48696,florianopolis,SC
+cust_2ad010aa008b,u_b96549612794,96275,sao paulo,SP
+cust_330f46053275,u_1f5f08aa4983,45976,salvador,BA
+cust_52d9f33ce52d,u_44a4febd7dcc,84177,sao paulo,SP
+cust_790e1f5c6194,u_ad1cfadd488b,16428,goiania,GO
+cust_c40d48ddbb14,u_7c50a9dc85f7,75107,fortaleza,CE
+cust_9d7d548b06c7,u_c60ea1ead17a,40162,curitiba,PR
+cust_dc63118fdd99,u_daa7bcd5aedc,56179,fortaleza,CE
+cust_4df9e6135603,u_f043aa3bc0f6,93442,brasilia,DF
+cust_edcc0d59fc2d,u_619a215c11db,91381,brasilia,DF
+cust_c7f7170fbe0b,u_a33d6ced9de7,98835,curitiba,PR
+cust_e6c735dba602,u_2d96536dfa27,96400,florianopolis,SC
+cust_e74f0dd4750a,u_f9cd1b322ad4,27927,goiania,GO
+cust_d955ef9d7a18,u_2401bd808041,22735,goiania,GO
+cust_6768bbbcef5e,u_585b3e9dc764,94717,goiania,GO
+cust_0c76a42a6412,u_137ffe516f06,50492,sao paulo,SP
+cust_b945340d17a5,u_161710cb9403,14373,recife,PE
+cust_7089e16d06ad,u_8bb9de0971e6,57823,fortaleza,CE
+cust_a4b5973df717,u_58ccd545993a,27224,florianopolis,SC
+cust_f20756aa7f4f,u_31c98167273e,48680,rio de janeiro,RJ
+cust_8fd1fa4b3258,u_fbe94dedf2c6,64460,porto alegre,RS
+cust_c8a84c5d07d9,u_466d8f8dbeed,36318,belo horizonte,MG
+cust_6a642c226e35,u_aaaa5bb1c4c6,80701,belo horizonte,MG
+cust_c4926a25d4b2,u_c6e81c211fb9,79579,porto alegre,RS
+cust_fbd986d4286f,u_3cfecf97658d,45720,campinas,SP
+cust_f7d7f1d7b50a,u_b6f722f3f07b,43681,belo horizonte,MG
+cust_049cd030caf4,u_9335a6eba556,48684,recife,PE
+cust_fcd782055670,u_73dc6759d18b,54396,florianopolis,SC
+cust_8e0b203a456a,u_c0e3d4b8363b,71385,rio de janeiro,RJ
+cust_fb80a1f12847,u_8aa282354177,28449,rio de janeiro,RJ
+cust_2d6603cc4378,u_2c34bdbf24fd,98647,brasilia,DF
+cust_51cf0cb98b78,u_7f03b60c16e2,98395,florianopolis,SC
+cust_5817e58a8b76,u_290638b792e4,83048,salvador,BA
+cust_68b1679f2f79,u_9f97909dc33b,21836,porto alegre,RS
+cust_0e72ec2d8710,u_916477dbf585,11824,salvador,BA
+cust_1b4f83d14e79,u_1b3ba72b2dd1,80329,curitiba,PR
+cust_2092524ac576,u_c76db024dad3,69609,rio de janeiro,RJ
+cust_369ddab1f3c2,u_a688400d96ca,98188,porto alegre,RS
+cust_cf1bea3967d5,u_b199a58ee6ac,98125,florianopolis,SC
+cust_a2b25bb88e29,u_9aee420147cc,86619,curitiba,PR
+cust_d84edd32ea37,u_b2ce2012b530,93695,salvador,BA
+cust_db1ebd9bfad4,u_027132089dfc,24201,porto alegre,RS
+cust_822d94924e7d,u_16e07434e9d4,40647,goiania,GO
+cust_78c83da20a0e,u_a6070854a759,13280,recife,PE
+cust_a021c8d4bec1,u_8181876a51ee,83584,fortaleza,CE
+cust_91179f7903ac,u_1bdfd2812c0a,89964,porto alegre,RS
+cust_e26630399401,u_3d2a19a71f8a,94889,brasilia,DF
+cust_1dbe694054ec,u_a07d25df6022,93283,rio de janeiro,RJ
+cust_22bce1203e29,u_c8dac2d9dbdd,49608,recife,PE
+cust_a7ec691944ed,u_35650f00ee28,63516,goiania,GO
+cust_77e0d616365f,u_808e46faeb1f,28320,rio de janeiro,RJ
+cust_6391e3ef69cd,u_41133e574e3e,14877,sao paulo,SP
+cust_fb2f3ef620da,u_880640606d7c,74569,curitiba,PR
+cust_63b0c8d16422,u_ce95a8c1f48c,22739,rio de janeiro,RJ
+cust_b8aa4d99a7a5,u_4f95142a4752,80457,brasilia,DF
+cust_998961ee80c4,u_f29f1d4a022f,60940,belo horizonte,MG
+cust_c7df37721710,u_423a183a37a7,58629,recife,PE
+cust_c01fbb20330b,u_827d67200dea,80804,goiania,GO
+cust_9a3911d05e80,u_b7c4f73e1c23,86983,salvador,BA
+cust_7b64bb66b314,u_d16818923b3c,30253,florianopolis,SC
+cust_a25f086f1784,u_3e99b72b1025,95841,salvador,BA
+cust_0dad07a9fdaa,u_0babb02256b5,74139,rio de janeiro,RJ
+cust_7398236bfe7d,u_7e0d60d397b8,63492,fortaleza,CE
+cust_32495260d737,u_949795c20f7f,14288,curitiba,PR
+cust_bef2c50f349b,u_3e973740a883,58566,florianopolis,SC
+cust_1c8e119f0f96,u_5c80e1c59071,68115,brasilia,DF
+cust_2cbdd65fdbc4,u_5d301b352021,40947,recife,PE
+cust_167bcfa659e7,u_081530646677,23022,porto alegre,RS
+cust_48de7fad9811,u_a3ef42e88ce5,58147,goiania,GO
+cust_9f49e90c6635,u_d48e2fb3cebf,94518,campinas,SP
+cust_1ae49ab52971,u_e63c67738228,17936,porto alegre,RS
+cust_158f81db363b,u_bb39626787c4,46160,salvador,BA
+cust_75c61633f88d,u_92ab107f165e,26011,brasilia,DF
+cust_0a122d24fb72,u_19af1e27ea25,22015,recife,PE
+cust_35a3ff6f8ca4,u_2850a20c112e,37801,goiania,GO
+cust_1177d674357f,u_121f239adb0f,93819,goiania,GO
+cust_7a968f0496db,u_88dfb91acac2,12799,fortaleza,CE
+cust_0585076b74f0,u_5918f69d46a2,53713,sao paulo,SP
+cust_e99733fff5a6,u_802ba9f0458f,26505,brasilia,DF
+cust_c472ffc533c3,u_a1b614852c73,36896,fortaleza,CE
+cust_ad4223a3512c,u_7bb6880cc890,82641,rio de janeiro,RJ
+cust_6d76264b2c03,u_419f298fe85b,86858,brasilia,DF
+cust_a3a6f44c7436,u_9c8414b8408b,40539,brasilia,DF
+cust_ddd0e6fd5681,u_2449ae0b2477,29340,porto alegre,RS
+cust_81c2460154d3,u_f814b352ccd6,10371,fortaleza,CE
+cust_a00dab1a762b,u_e3fc764df59a,28964,curitiba,PR
+cust_4f6a404d6867,u_68925d9fd5d8,80807,belo horizonte,MG
+cust_7a9d9c913187,u_85b7ebf5bbff,32871,curitiba,PR
+cust_e008fc1c8689,u_4cfe975942ef,96646,rio de janeiro,RJ
+cust_5b8dcc707561,u_8b8c26ce8851,27275,sao paulo,SP
+cust_cd848367196d,u_c760dcd33140,56955,sao paulo,SP
+cust_5d06ca273315,u_f76c1510d9a5,87182,brasilia,DF
+cust_9d96e4014dfa,u_2171d21b8089,12068,porto alegre,RS
+cust_a4193433c795,u_a4cd3887ad5d,44782,belo horizonte,MG
+cust_e24ab45af806,u_9396a0a3af05,26614,sao paulo,SP
+cust_5e4e74b80f32,u_fd71533603c3,65176,florianopolis,SC
+cust_ef299930451a,u_0ba61a4037b0,24896,campinas,SP
+cust_90331f56bbc2,u_40880ec500e4,18330,florianopolis,SC
+cust_694836896304,u_d905e64cb7ef,68756,recife,PE
+cust_9ae8a1acb7c0,u_98fc43b4c165,77271,porto alegre,RS
+cust_6de50b05dfc5,u_79ae13ff2bef,24293,fortaleza,CE
+cust_9f3e1c9b498d,u_89fa9c0f9dff,76039,recife,PE
+cust_ff1194c7e1ef,u_1a76ca14ccc6,90623,brasilia,DF
+cust_745e7e309533,u_e44f0bdf7cf4,96363,sao paulo,SP
+cust_de8a066312a8,u_7fb266ce1eac,49535,campinas,SP
+cust_e429655da52f,u_0e4471239b88,94323,recife,PE
+cust_846b24cd1818,u_42b5f4cf0c60,17972,sao paulo,SP
+cust_0fc768e4f50c,u_64916a27adf1,62640,recife,PE
+cust_07c26e4e0365,u_aa1827109d73,99928,salvador,BA
+cust_fbbc4217a5d0,u_bb741158843f,74260,rio de janeiro,RJ
+cust_ca36f93dc011,u_02928cbd3e3a,68138,florianopolis,SC
+cust_411dddcd4c73,u_f4c48350facb,20589,rio de janeiro,RJ
+cust_06e93da0c8e4,u_360b0fcbdd85,89730,porto alegre,RS
+cust_238400eadc75,u_79031aeca9a1,18609,belo horizonte,MG
+cust_94b6c83106ea,u_23c83ed3a4e3,46046,belo horizonte,MG
+cust_090e83457666,u_861d2642160b,92978,fortaleza,CE
+cust_3c63f731f713,u_5ccdd8e0362d,81874,fortaleza,CE
+cust_f6c5436ddffd,u_0542cb63dd0e,52622,florianopolis,SC
+cust_b1f61c06cb1b,u_0c4e521f0cab,88301,salvador,BA
+cust_6c29471bbbeb,u_fa9cceba2a60,48652,campinas,SP
+cust_a8c7e443e063,u_0f38d2479475,76263,recife,PE
+cust_46e298059632,u_783d1df11a5a,66387,fortaleza,CE
+cust_03dcdf20ec33,u_f750ea0de5ae,24996,rio de janeiro,RJ
+cust_9f95bb980493,u_4d0d8e19ce84,95316,goiania,GO
+cust_24142b104db8,u_1814326a0b00,38183,campinas,SP
+cust_c37809153047,u_2284a61a382e,69186,salvador,BA
+cust_d240d6daf910,u_a8951e8cdba2,64239,brasilia,DF
+cust_dd221af865e7,u_bee22b61fda3,69441,porto alegre,RS
+cust_cea6893cc0dd,u_8290c233e81e,64524,salvador,BA
+cust_14063f1a6f19,u_1dea0d3df17c,22463,florianopolis,SC
+cust_c9722fc75d62,u_949093e89c70,65936,porto alegre,RS
+cust_700bd134587f,u_2f1c36c5031a,97177,porto alegre,RS
+cust_7b045d1a64fc,u_ff54f5fe23d2,59060,curitiba,PR
+cust_a556abaa7c97,u_da74aba34b20,72163,belo horizonte,MG
+cust_26e9cffc545a,u_a9eee7f575ac,21957,rio de janeiro,RJ
+cust_09fafe8ca44e,u_0db92b10d02a,22219,rio de janeiro,RJ
+cust_3581f976f2c4,u_24949cf27421,22656,salvador,BA
+cust_00468f20c020,u_20a7ae41b9e8,58843,florianopolis,SC
+cust_4ef8ff9087e4,u_b16fd5185357,82924,belo horizonte,MG
+cust_ff0976778751,u_08be3903d569,86869,sao paulo,SP
+cust_376238ad68df,u_09c4870f62f2,83620,campinas,SP
+cust_c7be37ecae88,u_b38589b60a94,97819,porto alegre,RS
+cust_165544b73a2e,u_f8fb4358468d,63845,rio de janeiro,RJ
+cust_d746a35198ce,u_8bf5dd953881,97207,porto alegre,RS
+cust_afa99083e6f3,u_4628bf9745bf,16743,salvador,BA
+cust_a6dc1dbd7a2b,u_31cdaa1e9bcf,88696,curitiba,PR
+cust_970099d7d433,u_fbe6639e8216,56090,curitiba,PR
+cust_c236d98e742e,u_401ec22332f8,85748,rio de janeiro,RJ
+cust_f1595da26837,u_64c19e108313,37884,campinas,SP
+cust_67da60d8447a,u_3e3e7f282090,96079,belo horizonte,MG
+cust_64ad4c546171,u_103148bf2b5a,39392,recife,PE
+cust_691b5cd45929,u_79f4d0d40fe6,55890,rio de janeiro,RJ
+cust_838bbd4bab24,u_96947834b547,58176,campinas,SP
+cust_8b2c18b384d3,u_11812ba91f80,46512,rio de janeiro,RJ
+cust_ebcdba0b3b0e,u_9502f66d2809,39643,fortaleza,CE
+cust_3267113f8886,u_c4f6ac639e40,83526,salvador,BA
+cust_f83ca3ed31fb,u_636f36172ad9,90422,fortaleza,CE
+cust_6a1dcf546259,u_16639969a037,94239,goiania,GO
+cust_1e9aee94b547,u_5ea5a65c1189,13441,campinas,SP
+cust_2d13e87d5e12,u_f064310ac51c,96223,fortaleza,CE
+cust_70f748dbaa2b,u_360b28fc75db,45054,florianopolis,SC
+cust_70392dd626cd,u_643db83462c9,33647,sao paulo,SP
+cust_f6f03adc1e3e,u_43ef46edd296,50499,curitiba,PR
+cust_db81d566ec77,u_13452d9d9399,56009,porto alegre,RS
+cust_e674888ac69c,u_ecbc72392388,33777,sao paulo,SP
+cust_0e474407d9ac,u_dd7b53c81ada,84228,belo horizonte,MG
+cust_cf80a5a70ffa,u_3c4f1cadd92c,62531,goiania,GO
+cust_fba978289b69,u_35eabba43175,28595,rio de janeiro,RJ
+cust_72f45c2a0b8c,u_43539378847b,92991,florianopolis,SC
+cust_211c2797f256,u_552d07dddc91,22026,sao paulo,SP
+cust_fa0103cd5c5a,u_8baa4ff70d84,79531,florianopolis,SC
+cust_4c713ad915b8,u_8c3705be008d,59308,brasilia,DF
+cust_60d9e3aedd46,u_ce87a82bc0fa,69460,salvador,BA
+cust_d43098008403,u_0f5154df8f14,30631,porto alegre,RS
+cust_4097204ecce5,u_e3d00f4a66e0,50846,porto alegre,RS
+cust_38cf1df9e3ad,u_66f76626d325,52517,florianopolis,SC
+cust_2e5e279e84d6,u_5275cb06d04c,88148,fortaleza,CE
+cust_08bc3a270030,u_0e0554fc73ba,16895,rio de janeiro,RJ
+cust_e933a7abd25a,u_cb9585aba63c,30632,belo horizonte,MG
+cust_12f9a6415399,u_38d496e517ae,16522,fortaleza,CE
+cust_7bda6dbebede,u_07c5ad995e15,20693,goiania,GO
+cust_bb42c3d7799c,u_ebc75fad5695,68079,curitiba,PR
+cust_d98f2bf2f93d,u_79025d8560bc,65576,goiania,GO
+cust_c7cf8e4f6d52,u_db3bff6561aa,89570,recife,PE
+cust_b7884267001a,u_6af5abb665a1,64287,recife,PE
+cust_756055210524,u_7373f13a157c,38255,curitiba,PR
+cust_720dab5c51aa,u_a6bfd516eea8,24918,campinas,SP
+cust_e42bb1872b9d,u_ed5d5cfb8450,66349,porto alegre,RS
+cust_d550bb0dea30,u_93bb03984013,47125,rio de janeiro,RJ
+cust_47513bef183a,u_8d7d4ec4c7c1,98930,goiania,GO
+cust_51a67d37e6e1,u_996aa6f431d7,73783,fortaleza,CE
+cust_ca37bddfa99b,u_14a051d0e597,97442,campinas,SP
+cust_c235e0e08bb0,u_fa5469f0e5e2,15952,curitiba,PR
+cust_4b41cdd32030,u_a4ca54c86c65,61807,brasilia,DF
+cust_fc6b9bb9139b,u_d0eeb41e7af3,17180,fortaleza,CE
+cust_442008040083,u_69f894f34634,36794,sao paulo,SP
+cust_15a03b472400,u_4f08452ef1da,37686,curitiba,PR
+cust_31410f3e0af4,u_32ac2517435b,43491,belo horizonte,MG
+cust_25a27bf9178f,u_aa78b3b6876b,53007,curitiba,PR
+cust_6232ecc05f97,u_ec2a200d17ba,11013,rio de janeiro,RJ
+cust_546efbdd7baf,u_7ea2705bdde6,66446,recife,PE
+cust_2c35c6cfb847,u_04f3649f4c95,26932,belo horizonte,MG
+cust_c1eb36c6b9e1,u_4f701c83c00a,79806,salvador,BA
+cust_463141118cd5,u_94a66006c6b6,40161,florianopolis,SC
+cust_18d5849cea6f,u_723e866f2321,83233,campinas,SP
+cust_eb6af8904a84,u_3ced09b91691,56421,goiania,GO
+cust_9b1b924bb538,u_7856ac602ef2,62044,rio de janeiro,RJ
+cust_414eabb08b88,u_9b8cd5af592d,15544,florianopolis,SC
+cust_6c132e1b772a,u_8cf22f180d48,12456,salvador,BA
+cust_4b7627ecf908,u_11f9351a3675,20205,recife,PE
+cust_867f6dd01119,u_2f2e8651e517,85465,porto alegre,RS
+cust_af2f11580c0c,u_27f33913bf02,85156,salvador,BA
+cust_a0a6e91494ff,u_5cb4466b5f5e,93904,salvador,BA
+cust_e23333f4b602,u_d611385e6ba4,47947,salvador,BA
+cust_d7f01ddc5116,u_fe57474869aa,63088,rio de janeiro,RJ
+cust_aae5e24a5a54,u_72f9639ddcad,52568,sao paulo,SP
+cust_9a0ce6273bf3,u_943507d9cc4d,91018,belo horizonte,MG
+cust_b4c52da3ac2b,u_20d1142c8dd9,57428,recife,PE
+cust_a0e5bfd19473,u_5a3537558454,67240,rio de janeiro,RJ
+cust_4244f4927d96,u_c74c9b14a6c1,41891,rio de janeiro,RJ
+cust_c6ae96b2fea0,u_d42f2221daaf,87184,salvador,BA
+cust_97ec37325c12,u_8bab76dcd86b,78676,salvador,BA
+cust_f4e0228a03a8,u_c59e18a5a937,61873,rio de janeiro,RJ
+cust_50f5c449f512,u_4186cc05a996,54500,curitiba,PR
+cust_6306e3c474bb,u_3f6a45eb2614,53655,brasilia,DF
+cust_94682368f38e,u_51c0e76db47d,20011,belo horizonte,MG
+cust_932be497dc5a,u_92e5545d67f2,92998,campinas,SP
+cust_e3c8a00afb63,u_29017a7672ce,79547,rio de janeiro,RJ
+cust_e5250e00f39a,u_7790d39f8dda,35415,campinas,SP
+cust_567892134563,u_95b68275c884,56019,porto alegre,RS
+cust_a4701fb8e177,u_088e296e7425,94599,florianopolis,SC
+cust_5074a0fb7253,u_ba4852f81e27,40968,belo horizonte,MG
+cust_f62278707504,u_870809d9e610,29194,rio de janeiro,RJ
+cust_28195686f083,u_70c711c4bbf1,35856,curitiba,PR
+cust_66d892f2cfcc,u_fadd9c89a921,88957,belo horizonte,MG
+cust_79e5364e7dd8,u_72feb459462b,95918,belo horizonte,MG
+cust_3f0a24cc542d,u_60f1c901f586,33218,rio de janeiro,RJ
+cust_e70c9c10cf58,u_176e4d55adb3,74764,goiania,GO
+cust_54b03e8c1f82,u_406d47eb33d5,83889,recife,PE
+cust_0eeb8e11476e,u_bd9a13efc0b1,68838,fortaleza,CE
+cust_a755ee3e3f0a,u_9bfe2baca207,83989,goiania,GO
+cust_dc6f9d6ce42b,u_1a3c3dcaa586,93269,goiania,GO
+cust_48da185f8cde,u_3418165c73c2,52363,fortaleza,CE
+cust_1f6653189f42,u_4d5673535ebf,51436,goiania,GO
+cust_408ab6a12d45,u_b792055929b8,67640,belo horizonte,MG
+cust_f5f2445460fb,u_dba8ec199126,71462,rio de janeiro,RJ
+cust_0c8542b663b0,u_f5f6a39454f2,92756,recife,PE
+cust_7abca4fa00ac,u_6802833fb4e4,46002,curitiba,PR
+cust_9ad1290e3c70,u_e8b65f222910,17362,fortaleza,CE
+cust_d6a38638f687,u_45cd5eeb040b,76497,porto alegre,RS
+cust_5050fbdbfbc6,u_e693a6ff9785,50685,rio de janeiro,RJ
+cust_210f22a7ef59,u_6be96e0439f0,69233,recife,PE
+cust_3aa977f1e3f7,u_20a79ca01b3c,17456,sao paulo,SP
+cust_b8732a286cde,u_f10c2c118494,47627,porto alegre,RS
+cust_e6da088f449f,u_62e9484cd938,94497,rio de janeiro,RJ
+cust_629855392593,u_5cc375dc8b09,90610,rio de janeiro,RJ
+cust_298095e9fc03,u_5e3ef7e25532,76462,fortaleza,CE
+cust_42e17ea2a662,u_8d3ab9c99088,70648,salvador,BA
+cust_ef14dbaaa346,u_862e4f8945fd,82655,fortaleza,CE
+cust_e8590a6d767a,u_a42e91785b4d,15376,florianopolis,SC
+cust_5cc126b69346,u_82d6caf57a60,84928,recife,PE
+cust_4c545f4e27e1,u_83ffe2e5d24f,34672,goiania,GO
+cust_41eab3da4dbb,u_61b73274bcdb,89299,porto alegre,RS
+cust_d761c7646b26,u_a64ecd1a00a3,75715,recife,PE
+cust_ab100219df2b,u_ab3f5c88f416,18109,belo horizonte,MG
+cust_aac7d78a7360,u_df0f1859e07a,23566,recife,PE
+cust_7cc9e2a10f6c,u_098909e120e2,21053,porto alegre,RS
+cust_c607cbe3b70a,u_a45804d0e8d5,94689,campinas,SP
+cust_ecd1973a3fe6,u_b3fddafafc24,15130,belo horizonte,MG
+cust_6ba5d6a67e01,u_98868431493e,67377,brasilia,DF
+cust_f799ac4fca0f,u_c381f69545f1,78690,recife,PE
+cust_33f8af0a5b97,u_a47342430f76,89928,campinas,SP
+cust_b0ec47a59b23,u_00e914df9974,57696,belo horizonte,MG
+cust_f2c735d58293,u_c1a49eb74c0f,47079,porto alegre,RS
+cust_c58655e60110,u_260bab635b88,63578,salvador,BA
+cust_f42135e396c2,u_e2e77b2a2542,98984,porto alegre,RS
+cust_8e2f79ee1629,u_9cc64584acaa,16863,fortaleza,CE
+cust_e65d37aec358,u_1d25ae476b03,94843,goiania,GO
+cust_a4ff479e2e9c,u_96e243a1437f,18639,porto alegre,RS
+cust_bf9803db4799,u_85371eaab80b,22387,porto alegre,RS
+cust_2d230a4c22a8,u_949ce860dd71,98916,campinas,SP
+cust_d29fb6b260f0,u_8ef50da5eb80,47243,salvador,BA
+cust_bec43b1b7ae2,u_87be67e07569,96057,curitiba,PR
+cust_09a6a2c6fcef,u_b57b705db540,29709,fortaleza,CE
+cust_36e8d929ed35,u_bc73ecedda5f,20682,porto alegre,RS
+cust_1cfe2d2b176e,u_7c0c42dca26c,96980,fortaleza,CE
+cust_a6b0580af4d9,u_a676fbcaec25,55851,belo horizonte,MG
+cust_31485a809ae2,u_039f232c5422,95990,curitiba,PR
+cust_3fc5e0a5c017,u_0dd85084ebb5,96787,florianopolis,SC
+cust_9b97deff5885,u_56224596a974,26901,salvador,BA
+cust_3de876c0cc57,u_a83d6ba792d6,21104,fortaleza,CE
+cust_627fb1bbdb3e,u_8955da8901a6,83259,curitiba,PR
+cust_ed652dfe3805,u_8398b7f68da5,94343,salvador,BA
+cust_4c02e77a74a4,u_5c0d0fc5c6e7,26750,porto alegre,RS
+cust_3074f43782fb,u_3f2df90922af,99838,goiania,GO
+cust_506b7ade42bb,u_7d9b91506d07,22249,campinas,SP
+cust_5e84d6329759,u_27b5c92f8105,97878,goiania,GO
+cust_cf1e75472b2c,u_359ef7f5b8a3,76648,salvador,BA
+cust_b1de8e65e119,u_29d0f24bf778,12389,porto alegre,RS
+cust_5eb1ebc61e23,u_0423f94052a9,50483,porto alegre,RS
+cust_8f060759e707,u_ad5b56acb390,38074,belo horizonte,MG
+cust_5f30e85a06c5,u_5444e212fbaa,73736,porto alegre,RS
+cust_3384640781ad,u_eb302897424f,39693,brasilia,DF
+cust_6da9b60233c2,u_39b0d44c5d3f,30308,belo horizonte,MG
+cust_9e769c9c19ea,u_978807c9591f,48770,rio de janeiro,RJ
+cust_a7c5faa20d6f,u_c0cbbf30a069,76543,rio de janeiro,RJ
+cust_d4e4e8a30bfe,u_c7ddf50dbb57,79013,campinas,SP
+cust_8271fc3eb954,u_5f3cd97e8100,96760,sao paulo,SP
+cust_d28e27d658bc,u_d61f04943a0e,91006,porto alegre,RS
+cust_ef428763eb2c,u_67315a938fa3,88282,belo horizonte,MG
+cust_1a2f52db3c48,u_90f7cdca2a4e,30218,salvador,BA
+cust_d6327fe25b68,u_e9ad52134dcf,33703,belo horizonte,MG
+cust_02597d6c1384,u_145562ba0c5d,91885,florianopolis,SC
+cust_daf7d15fc75a,u_0ffc9e73fb2c,67366,belo horizonte,MG
+cust_3687c80401bb,u_f34edc9b2b49,63852,sao paulo,SP
+cust_f4db2d523af9,u_7a663fc513f3,98652,porto alegre,RS
+cust_3dfd19aa3c72,u_f3a6ed3b3275,41133,florianopolis,SC
+cust_28f842e06dd0,u_5e8e2bea0373,90031,recife,PE
+cust_f2165af978a9,u_f6fc37cf0df1,68841,curitiba,PR
+cust_59bde87784f1,u_2df79accecea,79993,brasilia,DF
+cust_bf000bb135e9,u_5c9caeeccd9f,50562,brasilia,DF
+cust_65e64567456c,u_a76637fa0a7b,35430,recife,PE
+cust_9a674f919bb5,u_45bc86d868fc,98907,porto alegre,RS
+cust_3c59e0ca5336,u_9496f89ab47c,67749,fortaleza,CE
+cust_df2ec1db7396,u_00f1bbab45b0,46932,recife,PE
+cust_cdd5bad66296,u_8c73a4b47895,75916,salvador,BA
+cust_07713de92bcd,u_beb0e528fa68,64874,campinas,SP
+cust_3a8bd0ec949a,u_4e603684b3c9,36174,belo horizonte,MG
+cust_fddd7b68a1c6,u_69d1d5e7d923,28140,fortaleza,CE
+cust_0d8666d0cb77,u_2fc940d7613e,16839,curitiba,PR
+cust_231073b0e496,u_30e71ddeb5ae,72991,goiania,GO
+cust_a044fb7d3c28,u_7f45772b4893,82684,porto alegre,RS
+cust_3393c3c8db67,u_544deeb37b6b,77621,rio de janeiro,RJ
+cust_546f570a0205,u_724aabad57f1,47363,rio de janeiro,RJ
+cust_40255edc7800,u_7c3c65a46cc9,31012,rio de janeiro,RJ
+cust_8edade1f841f,u_664cee7639f8,68893,curitiba,PR
+cust_f2af7568bfdd,u_ed1de3d2615e,29313,campinas,SP
+cust_e3307793be65,u_ba1966b18cae,22021,salvador,BA
+cust_639944c7aaf6,u_9ef40bee94fc,69130,brasilia,DF
+cust_05c71a5217bf,u_479e7c9a5e25,13495,porto alegre,RS
+cust_8fc7a688b070,u_746107e99143,16980,salvador,BA
+cust_db8d71987a66,u_c5b3194a62c2,75799,salvador,BA
+cust_bc4736195cae,u_ac627a3f3337,40903,porto alegre,RS
+cust_c0a697505774,u_e3a3d419da0c,20696,salvador,BA
+cust_6e2a9345b646,u_401848ec0875,39430,porto alegre,RS
+cust_f7472889b9e5,u_ec7eea8dd50e,51770,sao paulo,SP
+cust_5b14a4c08489,u_c2cdc7aca26a,95191,rio de janeiro,RJ
+cust_2294c1059c53,u_c3b18035c53a,29142,porto alegre,RS
+cust_3a4c7d5f82ed,u_650d8f4a2b55,15020,belo horizonte,MG
+cust_b5f41b60029e,u_1818d4d57e32,71925,curitiba,PR
+cust_e48b31ee2599,u_ccfeec7f0a81,28191,florianopolis,SC
+cust_bb3868a52695,u_d05944fc3293,71487,florianopolis,SC
+cust_39ebd681ba8a,u_62f293767ca6,90654,recife,PE
+cust_b61528930b13,u_9045c21a11ba,20384,sao paulo,SP
+cust_09d7304de085,u_9efc2a5d7da1,43544,sao paulo,SP
+cust_a097176e963d,u_b6b46c4df369,29597,brasilia,DF
+cust_e0b29b33d0c6,u_f0d6b748b73b,89807,campinas,SP
+cust_478a575ca0a3,u_f37a5a05f6b6,65476,campinas,SP
+cust_6f4060378b4f,u_2d8ebb38b1c5,47762,rio de janeiro,RJ
+cust_165f04c73276,u_b196991ebe7f,49472,brasilia,DF
+cust_5af06e2dcf5a,u_7fa7f667a200,16258,rio de janeiro,RJ
+cust_09fb1994b595,u_62bb1206fe83,65027,brasilia,DF
+cust_6e11def56499,u_fc8192a3d4fb,91633,goiania,GO
+cust_bb39340736f2,u_b2f54dd7b238,18232,recife,PE
+cust_b745abe18862,u_2a97d35eed71,75513,rio de janeiro,RJ
+cust_ea6be6f19433,u_1100292128f3,80261,fortaleza,CE
+cust_5390de49c708,u_e3222fabd2b3,92831,sao paulo,SP
+cust_20b5e57b296f,u_7feb2b2e3e65,85372,campinas,SP
+cust_fa5d6fd24a67,u_3b299f55a3ad,28818,brasilia,DF
+cust_ecb167870329,u_ee7e020846ec,66261,curitiba,PR
+cust_ee5f60823c3d,u_46a7c333045e,90584,sao paulo,SP
+cust_adcc3e9f7d98,u_30beee126754,41531,porto alegre,RS
+cust_e6390a647579,u_6a5f68851c91,64600,fortaleza,CE
+cust_d1a5ec638beb,u_1454cfd78b74,97080,belo horizonte,MG
+cust_1185a73e52fa,u_7ce045a7a73f,21221,goiania,GO
+cust_cf190c62346e,u_72d139e83c3c,57265,campinas,SP
+cust_74ddc483d23b,u_30e10bc4aa2f,78951,rio de janeiro,RJ
+cust_e725d931588d,u_8bc5d3a2c951,76496,campinas,SP
+cust_2472f64805e7,u_1d71d71759cb,82633,campinas,SP
+cust_16c1fd0efc4b,u_3179cfb86aef,61177,sao paulo,SP
+cust_b9d5f19fd51b,u_acacc2860338,15706,recife,PE
+cust_ffe58d4d53ca,u_47d6641882f5,60709,goiania,GO
+cust_f2ef140b1033,u_f357d733e328,43246,porto alegre,RS
+cust_4cfd0ca02610,u_120187ff0503,12128,florianopolis,SC
+cust_f612ffe61d32,u_f16a0ab0cbb8,18855,porto alegre,RS
+cust_1d374fc67141,u_32113d0bee7f,41604,porto alegre,RS
+cust_c8d2da7b96e4,u_db62b254a71a,96127,florianopolis,SC
+cust_77c95c025dcb,u_c1f3e6deb1fb,23587,goiania,GO
+cust_8bede76182fd,u_c2c486e322b2,53583,fortaleza,CE
+cust_2b2af8ae4544,u_6da4a66bfef1,15811,belo horizonte,MG
+cust_304feaa5429f,u_236473d8b60b,81567,porto alegre,RS
+cust_bb0d93ba2636,u_13b3ad613f54,94252,porto alegre,RS
+cust_8de0e71cbd38,u_4cd33b58c20b,99742,belo horizonte,MG
+cust_430046347bf7,u_3de3e16d0673,72722,recife,PE
+cust_f3c4e535b2f5,u_41208a6121f7,33891,goiania,GO
+cust_ad2944e4ff26,u_df67346ee2e6,18270,belo horizonte,MG
+cust_44aece2abd98,u_4ef5f9c75b08,69988,florianopolis,SC
+cust_c0b69df773c8,u_be927be1b4be,48462,sao paulo,SP
+cust_9c618cc3a90e,u_fd0bad13192a,15741,brasilia,DF
+cust_7e71f5e71372,u_49bb823bd0b4,15492,brasilia,DF
+cust_e789d217ef22,u_0a464cc35b28,50642,porto alegre,RS
+cust_edfc93e3c78f,u_d9d275750e09,62196,campinas,SP
+cust_6fd099e90ef5,u_1eaaaf4732e7,72049,campinas,SP
+cust_9b98e5566d69,u_dbefdeef8f77,14799,curitiba,PR
+cust_c6eab28ad5a3,u_9cbbe07af330,35048,goiania,GO
+cust_306847a7bb95,u_47c8a85b7817,56789,curitiba,PR
+cust_d5544a070ed4,u_590886f7bcb3,95948,sao paulo,SP
+cust_ed8d9d8e2402,u_9325843a459e,45811,porto alegre,RS
+cust_045f42f748ba,u_396e824b99c4,58237,rio de janeiro,RJ
+cust_a7f0cceeb716,u_5520891e5f8d,62431,salvador,BA
+cust_16d8667bd80e,u_a35dccd000fb,67637,florianopolis,SC
+cust_1ec79e94e350,u_566b38ee899d,54438,salvador,BA
+cust_b99c68298754,u_8f1a5c655f8a,75038,belo horizonte,MG
+cust_8d4d0ae77249,u_ea8c6f631ff4,75211,florianopolis,SC
+cust_ec7094bec4e1,u_c5456e313522,78062,porto alegre,RS
+cust_55d6166577dc,u_fe022a0c95b8,20828,curitiba,PR
+cust_82fb17ab0b29,u_2b7cb2035f59,65640,florianopolis,SC
+cust_ca66c90b9273,u_e71e4667f04b,66440,rio de janeiro,RJ
+cust_6ced02e57384,u_a514c2cb0b0a,33652,fortaleza,CE
+cust_7a233f81bd01,u_2fbb49507c98,48504,campinas,SP
+cust_858a76305819,u_bcf6e21772d9,23447,porto alegre,RS
+cust_8b6188ab234b,u_3d92f200bece,52981,rio de janeiro,RJ
+cust_aa4f55201c73,u_20a147fa2dd6,48750,goiania,GO
+cust_9e787e387c1c,u_c11eaf4ce923,68447,curitiba,PR
+cust_dd20c05cb8ee,u_5273dab54b3f,65851,fortaleza,CE
+cust_44807406c4a2,u_a14f3a149b71,68183,belo horizonte,MG
+cust_b2c8598fce7b,u_68cc47d22cbd,68606,porto alegre,RS
+cust_71b868843be8,u_e4a134886d01,56210,sao paulo,SP
+cust_61ae035cfcc8,u_7db3baac1069,67008,fortaleza,CE
+cust_d3206e3fb546,u_0140d59618b0,93816,curitiba,PR
+cust_ae7ca2439c83,u_2294049ad0f5,19835,sao paulo,SP
+cust_dbff44120546,u_932e8dfe3481,93560,goiania,GO
+cust_e4a6d38746f6,u_ae3e1fa11dd8,57619,salvador,BA
+cust_3907e63ca46d,u_4153d7a21120,99051,campinas,SP
+cust_36b633757cb4,u_fdb08ff1a84b,14081,belo horizonte,MG
+cust_1bcf716cb098,u_8942505914d1,89635,belo horizonte,MG
+cust_8ab8435d6379,u_f63428ebe3ed,67432,goiania,GO
+cust_8ec174cd0fd8,u_adb265038c7e,26545,sao paulo,SP
+cust_3c0fbf1ca434,u_1f7a1e529723,40932,rio de janeiro,RJ
+cust_ac6772a1beef,u_74c9c94ae4fe,58015,goiania,GO
+cust_28bca4db35d8,u_92a0ec4c0ba8,60181,porto alegre,RS
+cust_70f48d1c33af,u_f8357f5bf221,14244,fortaleza,CE
+cust_c4176a37cffe,u_e957d624bd6c,30111,fortaleza,CE
+cust_e95ef335eba7,u_4a78ca58b2c8,68972,goiania,GO
+cust_cb359e345a2e,u_9dc5cadd304e,58760,porto alegre,RS
+cust_ec5c9acbcd02,u_71d1a26cb381,20077,recife,PE
+cust_35939530b8b2,u_9aec1553f619,28047,fortaleza,CE
+cust_6cdd3a689a2a,u_58a543092a68,58096,campinas,SP
+cust_f785ef88e8cc,u_ee45d1a9e32f,51207,salvador,BA
+cust_15b1f3a138da,u_f9edd20d0e8f,46528,goiania,GO
+cust_5c8e122f9750,u_688821d7e6eb,24869,brasilia,DF
+cust_38acf041ab85,u_f26d888c8ab6,34385,sao paulo,SP
+cust_e814f67f0a8d,u_d031cdf0d766,77861,recife,PE
+cust_d7a6d7cf480e,u_ec6521f54dda,83619,salvador,BA
+cust_d852fc2d3805,u_1b206a0b7e60,44311,rio de janeiro,RJ
+cust_50f659208838,u_5d1217bb2b9c,68493,curitiba,PR
+cust_ecceb93757d1,u_5b93b5f02e5c,90199,brasilia,DF
+cust_c18f2f362dca,u_cb1576362645,74382,curitiba,PR
+cust_daaa41287a8e,u_1295bdfe37a5,26074,brasilia,DF
+cust_b7dd74e93fcf,u_107f2da680df,19706,belo horizonte,MG
+cust_c93dc9d7ca4f,u_0e2eceb66e88,32630,recife,PE
+cust_461f984eca35,u_720c4db8bf1a,68341,florianopolis,SC
+cust_23ebdaa79b1f,u_c7d4409f7a6d,99381,rio de janeiro,RJ
+cust_296c332cb234,u_190400ec71b5,97535,porto alegre,RS
+cust_93fade062f77,u_59ba79670a50,18511,porto alegre,RS
+cust_3a793225f9db,u_d02a79e19bce,81063,campinas,SP
+cust_0f555978c58e,u_afa216677df8,49315,curitiba,PR
+cust_7dd0d58eca3c,u_ff4a0bad4ec1,93584,belo horizonte,MG
+cust_a9ad48153920,u_84745ddfbac3,57381,belo horizonte,MG
+cust_747f44a20043,u_1a572c485e11,39391,campinas,SP
+cust_130161679922,u_b92519aac3d8,36342,rio de janeiro,RJ
+cust_86fde0870dec,u_919393b34ca1,41029,belo horizonte,MG
+cust_8e620251ad77,u_04d624f8622d,13445,recife,PE
+cust_37ae2a5e6fa5,u_5aeaed46ed91,82616,porto alegre,RS
+cust_5084603f2d34,u_4b5172a5f1ea,58353,fortaleza,CE
+cust_f852d19b6d12,u_9398dfcac837,82305,recife,PE
+cust_3d0297bd85ff,u_db0f0844b0c4,90209,belo horizonte,MG
+cust_6b600151036d,u_26d804e63cc4,18617,rio de janeiro,RJ
+cust_52025f3fa31c,u_0783b812ae4a,62187,curitiba,PR
+cust_040d26ed1e5c,u_c97acc24fca9,72739,florianopolis,SC
+cust_671f2d00d1f3,u_91746430808d,63843,campinas,SP
+cust_683123392431,u_6775fe51aa96,85353,salvador,BA
+cust_9c05865692b9,u_8d4ae1708516,26426,rio de janeiro,RJ
+cust_adc2a851299e,u_99aa8b3fae57,94192,porto alegre,RS
+cust_c4a5bd1a580b,u_e98059c3de64,68979,rio de janeiro,RJ
+cust_a4285bdc5fbc,u_ee609b57afaa,99143,recife,PE
+cust_ffec1cee96b5,u_8aa2e038a708,55156,campinas,SP
+cust_be33a54746e8,u_8eab03989d4f,82260,belo horizonte,MG
+cust_3584fc6ec840,u_00105fb609da,87042,goiania,GO
+cust_ad5f030b38ab,u_c784ae396fe2,26912,belo horizonte,MG
+cust_2c3a41ae70bc,u_99086debae0b,75911,salvador,BA
+cust_b50d1fcdee2c,u_490c584147fc,26274,sao paulo,SP
+cust_655ff764aced,u_a061fa9dee12,30056,campinas,SP
+cust_a654d705a292,u_b7e2ccfd4d25,31581,curitiba,PR
+cust_c214a39dfc83,u_aa6fea368ceb,52291,belo horizonte,MG
+cust_cf952f2ff3fd,u_5376b03a58bd,39552,florianopolis,SC
+cust_b3a8d0593ad9,u_dad12b46171d,78012,porto alegre,RS
+cust_1af760a9e9aa,u_a8f215148208,20336,curitiba,PR
+cust_394d4a861e62,u_c19d25a6bef6,35729,curitiba,PR
+cust_ebbbbbd22228,u_cd71bc11d495,82199,goiania,GO
+cust_491205c60ec0,u_685f4570d067,26406,curitiba,PR
+cust_b971548059f2,u_f3d3dc1b2180,49691,goiania,GO
+cust_98460f5725eb,u_64bc39a658a3,79924,fortaleza,CE
+cust_4f735dabe969,u_6790ffc798b6,75873,rio de janeiro,RJ
+cust_edefec79a998,u_b3f565f1ac48,32103,goiania,GO
+cust_65796c01b2c9,u_53af420b4eeb,86106,fortaleza,CE
+cust_ab700c7e04b7,u_4b4793fdb2f8,32439,belo horizonte,MG
+cust_ad99173d778a,u_22a192ae7dc8,91851,goiania,GO
+cust_d7a8839cf513,u_2a699fadf9ea,89316,florianopolis,SC
+cust_8c2475338bbd,u_5be299afeaf5,83874,porto alegre,RS
+cust_59ceb1d7f8ca,u_756c18242c68,13718,sao paulo,SP
+cust_898d99bf1373,u_e93c321e5676,15958,rio de janeiro,RJ
+cust_e7d287047ea4,u_2791d388a76c,85598,goiania,GO
+cust_98e0c4d17608,u_98a504500c85,95344,curitiba,PR
+cust_d8956d1e886f,u_217889dfb6b0,84991,brasilia,DF
+cust_59e51b943c80,u_8ffc1defcaef,91016,salvador,BA
+cust_61072e606d68,u_f4a8b6032762,13969,goiania,GO
+cust_ddfa6b374a1a,u_f81d1450224d,92203,recife,PE
+cust_7092268186a3,u_4b693ba2e6d0,47967,campinas,SP
+cust_c0c62951b382,u_396f8d32cb28,49596,goiania,GO
+cust_13b6e2155332,u_4a3957ceb26d,42096,recife,PE
+cust_05c1bd359c1b,u_09f2e264222f,63227,goiania,GO
+cust_c05ae62ec274,u_11aa30e3c7e6,69446,curitiba,PR
+cust_087b6a9eaae3,u_446a7c8441e5,17852,rio de janeiro,RJ
+cust_26d7ac1e1da4,u_0c0829449e81,67619,belo horizonte,MG
+cust_e3e5abb914b6,u_bcd7a7cf017d,73471,salvador,BA
+cust_8f3aa70198f3,u_0eb2c71104fe,36741,recife,PE
+cust_58659930e4dc,u_9286334cb470,89516,porto alegre,RS
+cust_b14779e055cd,u_7a1a2bb0e3a4,50970,belo horizonte,MG
+cust_217a2475f325,u_b49b4f5d14dd,51853,florianopolis,SC
+cust_9f3d05ee532a,u_eb328bdf0c94,55268,florianopolis,SC
+cust_3b9f7ece3d7d,u_69e6ce161c50,27139,salvador,BA
+cust_87f1bc45db01,u_68f88964c221,77499,porto alegre,RS
+cust_11e0a73484f0,u_353ce2a0f776,23917,campinas,SP
+cust_6e7bf539666d,u_e451fda6ac50,41685,porto alegre,RS
+cust_a6376e9887e8,u_b88c05d114f6,26059,recife,PE
+cust_bce22af926ae,u_51ab883adbd2,68929,curitiba,PR
+cust_68090c08f27f,u_c002a497d588,28465,brasilia,DF
+cust_7f262c7408e2,u_e4dde0fcc968,16632,rio de janeiro,RJ
+cust_b256202f1d29,u_50d6a8bd7392,60351,curitiba,PR
+cust_a166a81b4744,u_4294a5e38725,64805,fortaleza,CE
+cust_5762b13912db,u_9dc48d77846b,30932,brasilia,DF
+cust_cbec97cdfb20,u_bd8d64d9c3fe,85718,porto alegre,RS
+cust_2cc5b4c9e18e,u_4ccefa9b1e1a,50988,florianopolis,SC
+cust_437be85ca36e,u_04a469d68139,30885,brasilia,DF
+cust_b2f1cc0e7d3a,u_5bfdd875b67c,77466,recife,PE
+cust_c8970402a1f8,u_6a5b00becfa3,75373,recife,PE
+cust_61adfe95399f,u_eb7f23584fa9,75191,curitiba,PR
+cust_15d7e538cbe1,u_9467266e0772,21802,sao paulo,SP
+cust_d0608b3ec431,u_940b78cc4456,76249,salvador,BA
+cust_74cc5d7dda64,u_8eb7dde20ce3,41552,recife,PE
+cust_1a168e05b847,u_31a3d1b2d583,86460,brasilia,DF
+cust_cc975148faa7,u_0ea0a483c10c,16377,porto alegre,RS
+cust_95815a131ee4,u_05705591596b,46877,sao paulo,SP
+cust_ed91038cf2f0,u_73b83d30fd44,88317,recife,PE
+cust_051ca4acc70e,u_960065497609,98148,goiania,GO
+cust_b94f7322d793,u_bc6d51c1db6a,47453,recife,PE
+cust_c7e1ea24517b,u_59f5a66c3b99,11071,campinas,SP
+cust_661b27091fd8,u_05a40460f2c5,66482,rio de janeiro,RJ
+cust_2770251fbb36,u_0cfcc04fe5f3,44664,belo horizonte,MG
+cust_20bfd8cb6f75,u_ed0e4f6e7e50,57943,florianopolis,SC
+cust_ad40dd0ca294,u_b955a5eb5da9,57964,salvador,BA
+cust_68ef71a0c9ae,u_f67f4755c74a,62505,sao paulo,SP
+cust_be23975a9cba,u_a3fe88285d91,84747,sao paulo,SP
+cust_ab233e33a6a5,u_05c76766a4b7,35513,campinas,SP
+cust_78d9d3f6b9d8,u_a38b6ca4a4c1,82512,porto alegre,RS
+cust_80d9144f2e3a,u_28ec070485fb,19637,curitiba,PR
+cust_f305d193a2c5,u_d12043672f0a,76093,salvador,BA
+cust_1a29517ced6b,u_d2ad88d61582,82070,recife,PE
+cust_4cecad15fec8,u_30220ff28e43,91689,curitiba,PR
+cust_a7a743779d9d,u_0d6f55374e00,90090,goiania,GO
+cust_3b648cbea057,u_239a9cb7d367,26864,rio de janeiro,RJ
+cust_927f36ebab75,u_87c9adda5fad,61629,rio de janeiro,RJ
+cust_46a72aa44ce1,u_981ef3cc2eec,54444,porto alegre,RS
+cust_b6b684923f27,u_0b3aa7244ca0,57920,campinas,SP
+cust_a783a0459c97,u_acd97b6e79cb,36090,belo horizonte,MG
+cust_1cab0021bb20,u_49d22834389a,76731,fortaleza,CE
+cust_a17823fb903f,u_14b7ba813181,75546,salvador,BA
+cust_7ef81a8df65b,u_9ba91c36989a,15938,sao paulo,SP
+cust_3bd6a8093246,u_201003f6cdbb,27961,sao paulo,SP
+cust_6bad1c2afcd9,u_b9657169d230,53652,florianopolis,SC
+cust_470c8a79b054,u_df7ff275bf81,78069,recife,PE
+cust_ecf6ee499f21,u_6a99d4bdef70,29521,recife,PE
+cust_c39a69d4ec4f,u_78ed1db8b259,77568,fortaleza,CE
+cust_e3c4bcbb2206,u_3621dfc3557d,52987,belo horizonte,MG
+cust_317519feeb7c,u_d36f60e7efb8,51750,fortaleza,CE
+cust_e39d5b8a2c0c,u_24953fafb753,61505,belo horizonte,MG
+cust_2738a3cd8d1e,u_b8b537a15c90,49221,fortaleza,CE
+cust_c244c865d9ef,u_24924f64eda4,54089,fortaleza,CE
+cust_9a0b72385836,u_febdf328eafc,76809,campinas,SP
+cust_874c8a536ad6,u_8a3e71975d7e,74205,campinas,SP
+cust_fd4408328aa5,u_89ef635d1400,83783,florianopolis,SC
+cust_fe5a3f04b7b2,u_f987e7a11a24,72245,curitiba,PR
+cust_5c35b92a0c55,u_2ed5cd059439,58281,sao paulo,SP
+cust_2e082fdbbf9f,u_db94bda39763,98317,porto alegre,RS
+cust_b707e445727b,u_00294eb6661d,64596,rio de janeiro,RJ
+cust_b6e4852fed5b,u_c007adbcfbde,50327,fortaleza,CE
+cust_f6a49b2372df,u_41a271fca648,92478,florianopolis,SC
+cust_0399866ef9d7,u_95e1a88a9e4a,88238,sao paulo,SP
+cust_c159f050eeff,u_a61d3e25ff77,44803,recife,PE
+cust_f5e2baeb7234,u_d7f52c3ed1d4,85821,goiania,GO
+cust_d1a453ea0729,u_450438689608,39824,fortaleza,CE
+cust_e03bc8764517,u_7c1732ac4ec0,16731,florianopolis,SC
+cust_6296b980caab,u_25d6646b9f4f,72973,fortaleza,CE
+cust_0948ed4bf766,u_047c4cc736d4,78712,belo horizonte,MG
+cust_9a96ece8b4ca,u_5d93543d090f,91230,goiania,GO
+cust_47acd9916c43,u_1cea6985485f,29369,salvador,BA
+cust_08762afac737,u_edd97373c277,41745,goiania,GO
+cust_926ddd6bcfdf,u_5e9cbdc1f964,85047,sao paulo,SP
+cust_28f1944b99c6,u_2e983c51235c,24404,florianopolis,SC
+cust_e9456295d3b7,u_f07d25d4c8b1,12482,brasilia,DF
+cust_6281c216c83c,u_0399efc06250,51116,recife,PE
+cust_f2fd6ce9376e,u_8263d216383b,29848,salvador,BA
+cust_11fccf7671b7,u_3c09e980fecf,36724,salvador,BA
+cust_90835ce35508,u_9427a221b5d1,75774,salvador,BA
+cust_06013615cd8b,u_28c85129c80b,71814,fortaleza,CE
+cust_b214543753dd,u_85e7fea9fbe1,18163,florianopolis,SC
+cust_88247a811071,u_6f0a5cf91350,28098,florianopolis,SC
+cust_5cbb309ad43e,u_6d6c30af214c,37176,campinas,SP
+cust_f4ece3d182f9,u_eef6f517b362,52604,campinas,SP
+cust_2c71f466da22,u_0e29f034f594,72701,goiania,GO
+cust_6b9b6972c9c9,u_058a1b0719ce,59391,campinas,SP
+cust_729a1363f63b,u_4fb05e73a4bf,32699,porto alegre,RS
+cust_e3955c1473b4,u_a42fbca91a53,79878,recife,PE
+cust_0d81c56ee9bf,u_9aca4dd8ffc1,81601,porto alegre,RS
+cust_57fd58dfeca1,u_b6f7e08dc571,98587,porto alegre,RS
+cust_713bef4b886f,u_ac50532b8b85,99226,florianopolis,SC
+cust_3dd707f60406,u_d3f26cacea34,44650,goiania,GO
+cust_1e6ba37550bf,u_794dfae84bbc,73462,fortaleza,CE
+cust_a9af690e9064,u_57208ac8afab,42311,brasilia,DF
+cust_082ecaa41b94,u_a747ff1560b3,83149,curitiba,PR
+cust_c7f60418fec6,u_b235eb0e9921,39473,curitiba,PR
+cust_9a40e78a6f8e,u_911e1e02d92d,47880,curitiba,PR
+cust_1d54d4f43d40,u_d051972846ad,37168,florianopolis,SC
+cust_2a0359b7149f,u_0e45e547f162,74094,florianopolis,SC
+cust_9b1c50b668cb,u_e8aac2cad3b1,72888,porto alegre,RS
+cust_18888ca0a9a1,u_66055f0199b3,83464,porto alegre,RS
+cust_4f3a523a67bb,u_ded5600d3e2f,45842,florianopolis,SC
+cust_98c21b9858fb,u_55c6df989fe2,25974,curitiba,PR
+cust_4623b982ec18,u_0361de014ff9,98686,fortaleza,CE
+cust_9bd3029a4c50,u_2dafd8766304,59767,campinas,SP
+cust_b5560a107cba,u_f3878a548a78,55237,salvador,BA
+cust_6db2d69bb5dd,u_88727023f1bc,48070,belo horizonte,MG
+cust_527943522b0c,u_513d080328a0,47700,sao paulo,SP
+cust_33ff8b857162,u_d45d7eecbce4,20358,florianopolis,SC
+cust_ee17b0f8b6a0,u_4259b92bc5e8,67983,porto alegre,RS
+cust_19504f8eca96,u_fe35459041fd,43612,goiania,GO
+cust_80f815830243,u_522e1e2ea265,72793,florianopolis,SC
+cust_fa7ee4fb4984,u_7fbfb64ae627,36485,brasilia,DF
+cust_9134a3bb7d04,u_cfe48b922dcf,45537,campinas,SP
+cust_201fa1be3fec,u_b79f484b6f7d,45601,campinas,SP
+cust_72bf2f1d355e,u_55a3f27c1c94,24316,belo horizonte,MG
+cust_6600f59d1898,u_830afdb14ef2,86917,fortaleza,CE
+cust_e9df0cbb7133,u_0acfbd6748bb,41779,brasilia,DF
+cust_4e09123acd92,u_63f5ffb69bbb,97796,sao paulo,SP
+cust_05aa4e02b88f,u_51d40572889c,39579,campinas,SP
+cust_463aebe8b33c,u_9b4296ad9083,40518,goiania,GO
+cust_a978f404dadf,u_11de60cb217b,23133,sao paulo,SP
+cust_306bf43f50bf,u_19be58bd4351,53292,salvador,BA
+cust_3bfe6c0e58da,u_8f4b0813f391,71918,florianopolis,SC
+cust_655556507944,u_3ec8f0816d2f,99285,rio de janeiro,RJ
+cust_b8fa9588bf17,u_3e13bbe9e9c0,10679,belo horizonte,MG
+cust_45843542e667,u_d67dcfc4553a,30701,campinas,SP
+cust_1bd0e7f2a5ea,u_2d575e180265,95575,salvador,BA
+cust_139d7f2949ef,u_c25cdc12e1fc,72580,recife,PE
+cust_7af040635b8c,u_0cd07fdb2c5e,36143,goiania,GO
+cust_c26819037f4f,u_42d0139293a8,52096,curitiba,PR
+cust_0177294a1e31,u_b2617e9c0750,94659,curitiba,PR
+cust_128c4cc8a845,u_fef5acacf3dd,21725,sao paulo,SP
+cust_17f6c52e4387,u_69ac5c4e5cd4,85252,goiania,GO
+cust_ad9be1abc2fd,u_ca60b523a3ed,80143,brasilia,DF
+cust_870ca7a9db1a,u_2853c6e257cb,14888,florianopolis,SC
+cust_927281cc1d29,u_6f4297becbda,64773,belo horizonte,MG
+cust_ab6754798e11,u_f78f6ee6b409,14763,belo horizonte,MG
+cust_e7ece4dd15fb,u_b165d0efe9e8,74930,salvador,BA
+cust_7da0e73e7ceb,u_9c65f5dbd570,47941,belo horizonte,MG
+cust_137e4533d923,u_693d29a40c1a,11214,sao paulo,SP
+cust_6fd9e4533f47,u_e744ae525ff7,84443,curitiba,PR
+cust_5afb39cb7888,u_a0765241009a,24064,fortaleza,CE
+cust_83eded239377,u_cb25010c9a2b,47298,porto alegre,RS
+cust_ecbeb7bcc2af,u_2b8118faadcc,94058,recife,PE
+cust_16654e154dfe,u_b18df60e1f6b,78723,campinas,SP
+cust_a9f3769a198c,u_7222567f6d08,27589,recife,PE
+cust_69e5997fc370,u_bb4036046314,71344,campinas,SP
+cust_7f3e6e21979c,u_c77c0858e6c4,35272,curitiba,PR
+cust_49aa2f1d8308,u_2354f9598c00,53343,rio de janeiro,RJ
+cust_7c494a82e25d,u_827f0a4924de,70150,belo horizonte,MG
+cust_ab71c7b50e25,u_05f6ab8881e0,43720,goiania,GO
+cust_9d8dfc838d15,u_152fa8f2ac98,34405,florianopolis,SC
+cust_1e9f81480c92,u_f15b89d8da0c,54185,sao paulo,SP
+cust_57fb7262e7a2,u_f0d25a47af27,84420,curitiba,PR
+cust_e7d0a9897c98,u_4636149f4e8a,35318,goiania,GO
+cust_6f31862eb47e,u_4aea31ce4d4d,90079,belo horizonte,MG
+cust_e58274cb9895,u_9c68a8d23eff,63148,goiania,GO
+cust_7516b01cb470,u_a2e5c705986a,77538,salvador,BA
+cust_fef6425e6eac,u_d153e0898483,21368,porto alegre,RS
+cust_4d85579e15c8,u_4aad9b565ea7,97720,salvador,BA
+cust_386d377ed5b4,u_60bdf631b2f1,34219,rio de janeiro,RJ
+cust_d4c0b22d0889,u_59e07bfc2fa8,72580,belo horizonte,MG
+cust_f831e5139a75,u_8449dfb03597,42512,porto alegre,RS
+cust_77f986a4ee37,u_03bc674908cb,44181,sao paulo,SP
+cust_4609705bcd05,u_87cdc5e0cdae,40870,salvador,BA
+cust_a25c4f29c0ed,u_fd4edc0c7f91,44995,recife,PE
+cust_4623a2e000cf,u_1b8cba8d1942,49576,porto alegre,RS
+cust_20eae5fe4f3b,u_1fb9b8cef95e,85088,fortaleza,CE
+cust_3753ab260fc3,u_192d423f6aa0,44282,sao paulo,SP
+cust_2469bb65b3ae,u_d6e82dacb3ab,57127,goiania,GO
+cust_67760b2e7e90,u_3afa2c12cbe7,40972,florianopolis,SC
+cust_90a7d1fbc6b2,u_ca60d138c8ea,97528,sao paulo,SP
+cust_c542d3b00388,u_236e7019c47d,71000,rio de janeiro,RJ
+cust_dbf32e8f7ec2,u_1fc3b3b14849,30934,curitiba,PR
+cust_de633884fcb7,u_61f200296b5f,99925,salvador,BA
+cust_58b0f5a97210,u_aa28beea1db8,50760,campinas,SP
+cust_cf13ec0c8c56,u_804e5d0a2aa4,25389,florianopolis,SC
+cust_eb93f604152a,u_78af554b6180,48671,goiania,GO
+cust_404bb8a3789f,u_0d2754fc0f23,90560,porto alegre,RS
+cust_19d5931ca568,u_91f3a4ad3e38,38721,brasilia,DF
+cust_6ffb6a39ed9d,u_79252b426c87,72676,belo horizonte,MG
+cust_38bf1f24155e,u_2d4bb8311d86,69634,belo horizonte,MG
+cust_62e5b24ef959,u_8c0e127c70fe,89395,florianopolis,SC
+cust_98b46eeec6c6,u_96eccb6c0686,64505,porto alegre,RS
+cust_a0a7d394cfa4,u_b80765423568,81989,florianopolis,SC
+cust_718a025a8f2a,u_5645a761ac25,80453,recife,PE
+cust_59bf403a4023,u_bc3a4a28f8db,38627,goiania,GO
+cust_e2720a0b5fed,u_c103f13f4c91,99173,brasilia,DF
+cust_6e7fa326d754,u_75c7833d49db,20730,fortaleza,CE
+cust_4b8f6ad467a2,u_e121fd84bae0,68556,campinas,SP
+cust_26117afbfba3,u_a3ae56b53b31,57419,campinas,SP
+cust_7c9a68d8f1e0,u_6ca9975deb69,83946,rio de janeiro,RJ
+cust_c99294dee068,u_9e6e9b25184e,18094,rio de janeiro,RJ
+cust_d427d6f8e922,u_93c8f91033bd,76255,campinas,SP
+cust_ff63ea190f84,u_e0cddaa666dc,85065,brasilia,DF
+cust_7a3577e5a87b,u_6e994fb2507c,29641,campinas,SP
+cust_dfe15aba51bd,u_0941014dce8a,53007,belo horizonte,MG
+cust_d962ac4e2883,u_00075cc9e8c2,67912,campinas,SP
+cust_05496e06874a,u_e691874526d1,99167,rio de janeiro,RJ
+cust_c4e1eaf8a948,u_af1e1d55c4e7,86434,brasilia,DF
+cust_e8b85c8fc98e,u_432377da8753,21919,recife,PE
+cust_f529f99171a6,u_1d6b9d2dd8dd,68390,campinas,SP
+cust_ee60f082a010,u_e74dd16eb489,69432,sao paulo,SP
+cust_c9459fe4c98c,u_9abb2ee01896,77272,belo horizonte,MG
+cust_034be80f66d9,u_b357dcf8e480,69873,salvador,BA
+cust_ad019f1bda35,u_e9d00ed9089a,17567,fortaleza,CE
+cust_ba236796aeff,u_a3ab7d9cef7c,70604,campinas,SP
+cust_a04aed90e919,u_18194b0eb80f,50392,goiania,GO
+cust_826ddf384ff9,u_6001a90a6851,12853,florianopolis,SC
+cust_669f1f06a53a,u_7d73704f88b3,43352,salvador,BA
+cust_252d6ecd3783,u_91160671deb6,38560,sao paulo,SP
+cust_f4a0c3d5307a,u_d37fa03118db,19572,fortaleza,CE
+cust_da68b726563d,u_8a5fc25b4fb1,65534,sao paulo,SP
+cust_a7820240a043,u_460d394c8b75,18357,porto alegre,RS
+cust_d4a6ae9dab9e,u_e3184c718cc5,17897,campinas,SP
+cust_6c348ec61632,u_a1a21b92a2fd,71875,rio de janeiro,RJ
+cust_5cd007cab6fb,u_ef9bcad58ed9,47629,sao paulo,SP
+cust_dd455d05e4fe,u_e26970b1bc42,33590,salvador,BA
+cust_edf1951ee613,u_dbfe3b1741e6,94085,belo horizonte,MG
+cust_d52d2cea5125,u_7ebcfb2397e5,94656,florianopolis,SC
+cust_e160fd51d51d,u_1a724abce8b3,59081,salvador,BA
+cust_5a4b203f8086,u_af771de141c3,68790,salvador,BA
+cust_aa3511cc7260,u_025d9c3cd5f0,59236,salvador,BA
+cust_fdb4771bec5d,u_6e8d20e9ced0,99486,rio de janeiro,RJ
+cust_8aec18440b31,u_98420f6acd6d,80687,goiania,GO
+cust_7003b0f09880,u_63e4c6c4126b,95660,belo horizonte,MG
+cust_d6693c92925f,u_2a8b29c7a2a8,25549,porto alegre,RS
+cust_db823aed5e0a,u_6403062c5d76,80419,belo horizonte,MG
+cust_cb6dad1d631c,u_f0a982d548c0,79316,salvador,BA
+cust_a9d32608a979,u_7dcc02d83e71,39188,belo horizonte,MG
+cust_59e8198862a5,u_a23a9cd2ffe9,12979,sao paulo,SP
+cust_883154785e08,u_ce4956bd32e2,70686,curitiba,PR
+cust_24e94ee1b179,u_63f3b73612df,81361,goiania,GO
+cust_db56b5eec173,u_73d8dc0a411f,79721,salvador,BA
+cust_63e713699f0e,u_1625be4d9728,40102,salvador,BA
+cust_a960c64c868b,u_3d3142a3d0e5,70375,brasilia,DF
+cust_548a7174cd2a,u_bbaa3aeb9694,30332,porto alegre,RS
+cust_ad9855d5f326,u_39be32631929,34704,curitiba,PR
+cust_b28e001e7a04,u_8f80955b7b51,24790,florianopolis,SC
+cust_bd7bb5992a67,u_4834e2b8f6bc,96533,sao paulo,SP
+cust_a10382503c19,u_7510fcc105b9,90599,salvador,BA
+cust_deea10692565,u_e9ff00ecfb83,41544,sao paulo,SP
+cust_5c2c2316658d,u_6fc65b2a3b37,18819,brasilia,DF
+cust_d546f700a911,u_4fb5e73471d3,87849,rio de janeiro,RJ
+cust_866f1c5852d6,u_2d920fd04922,68515,sao paulo,SP
+cust_edcec4750361,u_e3ba8e93be64,98083,fortaleza,CE
+cust_08da3fea113a,u_ef51b293002b,16380,florianopolis,SC
+cust_0fef3b48bb8f,u_dcd4692468d0,15798,brasilia,DF
+cust_709e3100662d,u_69c6447ac2df,67535,salvador,BA
+cust_b831db289bc2,u_f6dc13f1dd35,80747,brasilia,DF
+cust_95bf4b4cf8ed,u_63cd30b07a76,17398,brasilia,DF
+cust_1b6bea8e6f5b,u_2100d31c2fd2,76046,belo horizonte,MG
+cust_7288e7fce681,u_9700f75211b0,40692,curitiba,PR
+cust_e0c81d98c893,u_8f2d2d8abc76,85511,florianopolis,SC
+cust_a7dc1005c4f3,u_843d28d24543,85690,porto alegre,RS
+cust_8f8d65cf13ef,u_2c85ee8ec12f,98150,fortaleza,CE
+cust_659ab3db17da,u_eb18ef36b837,41051,porto alegre,RS
+cust_6306182b3839,u_73f06d5eb225,28777,curitiba,PR
+cust_82f3758b0851,u_b67dc325638c,78321,goiania,GO
+cust_0b2d5428df2f,u_ecebbca2e72e,64206,brasilia,DF
+cust_e03c06356c0a,u_2ee1dca609b1,46064,curitiba,PR
+cust_8cdeaa4e3a4f,u_ccc24a3b19f2,82970,sao paulo,SP
+cust_3ed96bacfb07,u_385565c655b7,32955,fortaleza,CE
+cust_67e648f89196,u_dc3996cb0665,98965,goiania,GO
+cust_c7d92c1ff9bc,u_541ea47a9d40,82856,salvador,BA
+cust_7b8566efe7c7,u_df2cf4c18797,16145,recife,PE
+cust_e315913a91b9,u_1d3b15be1ff4,94320,porto alegre,RS
+cust_cd57b3b35267,u_76b807ca9675,59958,goiania,GO
+cust_a1164c6a2a8c,u_d8139438ef3d,51777,campinas,SP
+cust_a2a033f9dd34,u_503f5a6b3969,64568,florianopolis,SC
+cust_a147efcbd640,u_8d01d64f1443,29558,salvador,BA
+cust_7e290cd8208e,u_7dc5e34f8cc4,59343,curitiba,PR
+cust_9a987c7a6dc6,u_d06b8b41a51d,80507,belo horizonte,MG
+cust_6c74f45cb907,u_0d7f02da1d18,41584,recife,PE
+cust_3ecc86ae423d,u_6fef025d45d9,49418,brasilia,DF
+cust_c0b56dc2dbfd,u_a47e77db90e9,28920,florianopolis,SC
+cust_48f3bb1f750f,u_865d1354fc22,17552,recife,PE
+cust_b6b70caec390,u_d39e67e54fd4,64090,campinas,SP
+cust_5bba3186d9cb,u_e8c76eb36eba,83044,salvador,BA
+cust_595a5954c4e1,u_5b1b4e99762c,27575,campinas,SP
+cust_6f2d4139352b,u_fbf1c9ca537b,41831,salvador,BA
+cust_59642605a07d,u_513020ba0123,36651,curitiba,PR
+cust_0096938a0239,u_d83625d448bd,94765,porto alegre,RS
+cust_4246786f773e,u_808bfc36fe89,68954,rio de janeiro,RJ
+cust_e5f61a79f491,u_b11544094d4b,22119,porto alegre,RS
+cust_1e65108302fc,u_a215deee8437,34966,campinas,SP
+cust_55150562a6d1,u_0b243465ba43,45187,sao paulo,SP
+cust_8e60599090b2,u_54d00923e944,98299,salvador,BA
+cust_d67678d83e56,u_79b5bb3847db,89026,fortaleza,CE
+cust_9b0cc37ec5db,u_81695f626581,19539,sao paulo,SP
+cust_51ad670ca6b0,u_082693309a81,87015,brasilia,DF
+cust_bea033a76832,u_79fee0c042dd,98008,florianopolis,SC
+cust_59114bc566d8,u_4fce79709749,38444,campinas,SP
+cust_e554887ad916,u_cc0dbefe990c,37379,recife,PE
+cust_6144ceb7797c,u_4bc59cc5f4c3,49739,porto alegre,RS
+cust_3393b8f91265,u_ebb7a0607121,37762,sao paulo,SP
+cust_e4bd6c291799,u_ad82bc0e82ab,25376,brasilia,DF
+cust_8ca7b2d4eb36,u_88c921cf5cbe,72773,florianopolis,SC
+cust_801947f78237,u_081fe6343b64,89220,brasilia,DF
+cust_307ed86c4ef3,u_adfb863ae6c8,36805,florianopolis,SC
+cust_d2598c416155,u_ba4f38b8f5cf,41369,salvador,BA
+cust_09a0e65dcec8,u_ee59a74328e8,52154,campinas,SP
+cust_9ac2b7eb48f5,u_0d72c423a584,59894,curitiba,PR
+cust_300e22e67d0c,u_328990e37c40,79946,recife,PE
+cust_11dcf7a5c86a,u_e36b00be440b,57088,goiania,GO
+cust_40bb5108fa74,u_a69609d4453b,44283,curitiba,PR
+cust_6c06409db2dd,u_78717ea70718,77215,porto alegre,RS
+cust_8084159c74e3,u_21aa9011e122,71080,recife,PE
+cust_283e2df5b90f,u_2e631f5d7394,71537,rio de janeiro,RJ
+cust_c19bb8439839,u_b973fc679e9d,36624,porto alegre,RS
+cust_ab6e290c35e8,u_3039c16136f0,51015,porto alegre,RS
+cust_8760a9fde565,u_0f02195b0099,15992,salvador,BA
+cust_2068b19321d5,u_d81a13103c31,39002,fortaleza,CE
+cust_6e954562daaf,u_cc2a1d4ef028,29126,florianopolis,SC

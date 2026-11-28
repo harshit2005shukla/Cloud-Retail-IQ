@@ -1,0 +1,26 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.production
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+*.pem
+*.key
+*.json
+
+# GCP service account
+airflow/keys/
+gcp-sa-key.json
+
+# OS
+.DS_Store
+Thumbs.db
